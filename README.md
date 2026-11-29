@@ -22,7 +22,7 @@ firmware. Switch on, press **PLAY**, and the story takes it from there.
 
 ## 日本語版 (Japanese edition)
 
-A separate Japanese edition is in each release as `obscura-X.Y-ja.fwsc`: every screen in Japanese, in the style of
+A separate Japanese edition is in each release as `obscura-ja-X.Y.fwsc`: every screen in Japanese, in the style of
 Japanese rail games. **[日本語ガイド](https://mammothcheese.github.io/obscuraline/guide_ja.html)**
 
 ## Build it yourself

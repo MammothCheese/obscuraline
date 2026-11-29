@@ -5,7 +5,7 @@
     python tools/ja/apply_ja.py        (once, on a clean checkout; Windows or Linux, needs Pillow)
 
 It changes the checkout in place, so run it on a copy: the release workflow copies the tree, runs this, and builds
-obscura-X.Y-ja.fwsc beside the English obscura-X.Y.fwsc (build.sh --release X.Y-ja).
+obscura-ja-X.Y.fwsc beside the English obscura-X.Y.fwsc (build.sh --release X.Y-ja, renamed to sort after it).
 
 What it does:
   1. tools/ja/ja_table.json: English -> Japanese for every line the game shows (tools/ja/ja_lines.py, keyed by
