@@ -16,6 +16,7 @@ complete source under the same licence too.
 | The wiring `platform.c`, the host mode `tests/host.c` | zvenson ([Dinghy](https://github.com/zvenson/dinghy)) |
 | The game Obscura Line is built on: `mo_*.c`, the puzzles `g_*.c` (but `g_travel.c`), `tools/gen_mo_tables.py`, `firmware/gen/mo_tables.h`, `tests/walkthrough.py`, `tools/content.py`, `tools/style/`; its puzzle designs | the Mechanica Obscura authors, GPL-3.0-only |
 | Obscura Line: `firmware/src/obscura.c`, `g_travel.c` (the train engine from DENSHA FM1), `g_rhythm.c`, `content/`, the lines and travel parts of `tools/content.py`, its story, music and art (all drawn in code) | MammothCheese (Eastlake Games), 2026, GPL-3.0-only |
+| The browser version: `emu/web.c`, `emu/build.sh`, `emu/build.ps1`, `docs/play.html`, `docs/play_ja.html`, `docs/play/emu.js` | MammothCheese, after Somewhere Else's play page and the Clavioline's `emu/web.c`, GPL-3.0-only |
 | The Japanese edition: `tools/ja/` (the translation, `apply_ja.py`, the kana cipher `g_cipher_kana.c`, after Mechanica Obscura's `g_cipher.c`), `tools/text_export.py`, `docs/guide_ja.html` | MammothCheese (Eastlake Games), 2026, GPL-3.0-only |
 
 ## Third-party material

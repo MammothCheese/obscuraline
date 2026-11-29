@@ -14,6 +14,9 @@ mystery at its heart.
 that work everywhere, and how to drive the train. Everything else is explained in the game itself, on a card before
 each puzzle and drive.
 
+**[Play it in your browser](https://mammothcheese.github.io/obscuraline/play.html)**: the real game on a pretend FM-1
+([日本語版](https://mammothcheese.github.io/obscuraline/play_ja.html)).
+
 ## Install
 
 Install it from [The Firmware Hub](https://thefirmwarehub.com/), or download the `.fwsc` from
@@ -40,6 +43,9 @@ sh tests/run_tests.sh       # the host tests
 On Windows, `wsl -d Ubuntu -- sh wsl_build.sh` does both from this folder.
 
 The Japanese edition: on a copy of this folder, `python3 tools/ja/apply_ja.py`, then `./build.sh`.
+
+The browser versions (`docs/play/obscura.js`, `obscura_ja.js`): `sh emu/build.sh` and `sh emu/build.sh ja` with
+Emscripten (on Windows, `emuuild.ps1`). They are committed, so rebuild them after changing the game.
 
 The story, the puzzles and the lines are plain text in [`content/`](content/): see `content/README.txt`. Change
 them and build again; `tools/content.py` checks them first.

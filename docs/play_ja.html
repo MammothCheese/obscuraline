@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0A061A">
+<title>OBSCURA LINE ブラウザで遊ぶ</title>
+<meta name="description" content="M-VAVE FM-1用の鉄道アドベンチャー「OBSCURA LINE」日本語版を、ブラウザで遊べます。">
+<link rel="icon" href="card/card_1.png">
+<style>
+:root {
+  --bg: #0A061A; --card: #150B2A; --line: #2E1D4A; --ink: #F2E8DC; --sub: #B4A6C8; --mag: #FF3CC8; --cyan: #3CE8FF; --gold: #ECBA5C;
+  --narrow: Bahnschrift, "Arial Narrow", "Roboto Condensed", "Helvetica Neue", Arial, sans-serif;
+  --sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; color: var(--ink); font: 16px/1.6 var(--sans); }
+a { color: var(--cyan); }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 22px; }
+header { border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
+.brand { font: 700 22px var(--narrow); letter-spacing: 3px; color: var(--ink); text-decoration: none; }
+.brand span { color: var(--cyan); }
+header nav a { color: var(--sub); text-decoration: none; font-size: 14px; margin-left: 16px; }
+header nav a:hover { color: var(--mag); }
+h1 { font: 700 clamp(30px, 4.4vw, 44px)/1.05 var(--narrow); margin: 26px 0 6px; letter-spacing: 1px; }
+h1 em { font-style: normal; color: var(--mag); }
+.lede { color: var(--sub); margin: 0 0 22px; font-size: 17px; }
+h2 { font: 700 26px var(--narrow); margin: 40px 0 12px; letter-spacing: .4px; }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 14px; font-size: 15px; }
+.box h3 { font: 700 18px var(--narrow); margin: 0 0 6px; color: var(--c, var(--cyan)); }
+table.k { border-collapse: collapse; width: 100%; font-size: 15px; }
+table.k td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.k td:first-child { white-space: nowrap; width: 1%; }
+kbd { font: 700 12px var(--mono); letter-spacing: .5px; background: var(--cyan); color: var(--bg); border-radius: 4px; padding: 2px 6px; }
+kbd.k { background: var(--line); color: var(--ink); }
+.kb { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; align-items: start; }
+@media (max-width: 760px) { .kb { grid-template-columns: 1fr; } }
+footer { border-top: 1px solid var(--line); color: var(--sub); font-size: 13px; margin-top: 44px; }
+footer .wrap { padding: 18px 22px 30px; }
+
+/* ---- the FM-1, in the case's own units (972 x 596), scaled to the box's width by play/emu.js */
+:root { --ivory: #EEE6CE; --orange: #FF8A3C; --chrome: #B4A6C8; }
+.fm1 { position: relative; width: 100%; max-width: 900px; margin: 0 auto; user-select: none; -webkit-user-select: none; touch-action: none; }
+#dev { position: absolute; left: 0; top: 0; width: 972px; height: 596px; transform-origin: 0 0; border-radius: 38px;
+  background: linear-gradient(180deg, #2A1A46, #170D2C); border: 1.5px solid #0A061A; box-shadow: 0 1px 0 rgba(255,255,255,.08) inset, 10px 10px 0 var(--mag); }
+#dev > * { position: absolute; }
+.lab { text-align: center; font: 700 12.5px var(--mono); letter-spacing: 1px; color: var(--chrome); }
+.knob { border-radius: 50%; background: radial-gradient(circle at 40% 35%, #F6EEDC, #A89E8A 70%); box-shadow: 0 3px 6px rgba(0,0,0,.45), 0 0 0 4px #120A22;
+  cursor: ns-resize; touch-action: none; }
+.knob::after { content: ""; position: absolute; left: 50%; top: 5px; width: 3px; height: 11px; margin-left: -1.5px; border-radius: 2px;
+  background: var(--mag); transform-origin: 50% 15px; transform: rotate(var(--a, 0deg)); }
+.bezel { background: #05030C; border-radius: 9px; box-shadow: 0 0 0 3px #3A2A5A; }
+#screen { position: absolute; z-index: 2; border-radius: 2px; background: #000; pointer-events: none; }
+.plate { background: #120A22; border: 1px solid #3A2A5A; }
+#dev .btn { border: 1px solid #c9bfa3; border-bottom-width: 3px; border-radius: 10px; background: var(--ivory); color: #1A1226; font: 700 12px var(--mono);
+  letter-spacing: .3px; cursor: pointer; padding: 0; touch-action: none; line-height: 1.1; margin: 0; }
+#dev .btn u { display: block; text-decoration: none; border-bottom: 1px solid #1A1226; margin: 0 6px 1px; padding-bottom: 1px; }
+#dev .btn.down { border-bottom-width: 1px; transform: translateY(2px); background: #ddd3b8; }
+#dev .btn.latch { outline: 2px solid var(--mag); outline-offset: 1px; }
+#dev .btn i { position: absolute; top: 4px; right: 5px; width: 6px; height: 6px; border-radius: 50%; background: #b9b09a; }
+#dev .btn.lit i { background: var(--orange); box-shadow: 0 0 6px var(--orange); }
+.key { border-radius: 21px; cursor: pointer; touch-action: none; }
+.key.w { background: var(--ivory); border: 1px solid #b8ae94; box-shadow: 0 3px 0 #9e957d; }
+.key.b { background: #1C1626; box-shadow: 0 3px 0 #000; }
+.key::before { content: ""; position: absolute; left: 50%; top: 18px; width: 4px; height: 24px; margin-left: -2px; border-radius: 2px; background: #3A3A40; }
+.key.b::before { background: #6a6f78; }
+.key.w::before { top: 22px; height: 38px; background: #cfc5aa; }
+.key.down { transform: translateY(2px); box-shadow: none; }
+.key.w.down { background: #f6d0ea; } .key.b.down { background: #4A2A5A; }
+.key.lit::before { background: var(--orange); box-shadow: 0 0 6px var(--orange); }
+.key span { position: absolute; left: 0; right: 0; bottom: 8px; text-align: center; font: 700 12px var(--mono); color: #8d846d; }
+.key.b span { color: #9aa0a8; }
+.keybed { pointer-events: none; background: #0E0820 !important; }
+.power { position: absolute; inset: 0; border-radius: 30px; background: rgba(10, 6, 26, .78); display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 14px; z-index: 5; backdrop-filter: blur(2px); text-align: center; padding: 20px; }
+.power button { font: 700 26px var(--narrow); letter-spacing: 2px; padding: 14px 34px; border: 0; border-radius: 10px; background: var(--mag); color: #0A061A;
+  cursor: pointer; box-shadow: 0 0 24px rgba(255, 60, 200, .5); }
+.power button:disabled { opacity: .85; cursor: default; }
+.power p { margin: 0; color: var(--sub); font-size: 15px; }
+.bar { display: flex; gap: 12px 16px; align-items: center; justify-content: center; flex-wrap: wrap; margin: 26px 2px 0; font-size: 14px; color: var(--sub); }
+.bar button { border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 6px 12px; border-radius: 8px; font: 700 13px var(--sans); cursor: pointer; }
+.bar button:hover { border-color: var(--cyan); color: var(--cyan); }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="guide_ja.html">OBSCURA <span>LINE</span></a>
+  <nav><a href="guide_ja.html">遊び方ガイド</a><a href="https://github.com/MammothCheese/obscuraline/releases/latest">ダウンロード</a><a href="play.html">English</a></nav>
+</div></header>
+
+<main class="wrap">
+<h1>ブラウザで<em>試運転</em></h1>
+<p class="lede">FM-1の実機と同じゲームを、ブラウザ上の仮想FM-1で遊べます。電源を入れれば、物語が始まります。</p>
+<div class="fm1" id="fm1" data-edition="ja">
+  <div id="dev"></div>
+  <canvas id="screen" width="240" height="240"></canvas>
+  <div class="power" id="power"><button id="on">電源を入れる</button><p>押すと音が鳴ります。</p></div>
+</div>
+<div class="bar">
+  <span>鍵盤はマウス、パソコンのキーボード、または</span>
+  <button id="midi">MIDIキーボードを接続</button>
+  <span id="midist"></span>
+  <button id="wipe">進行状況を消去</button>
+</div>
+
+<h2>操作</h2>
+<div class="kb">
+  <table class="k">
+    <tr><td><kbd>PLAY</kbd> &nbsp;<kbd class=k>SPACE</kbd></td><td>進む（開始・次へ・決定）</td></tr>
+    <tr><td><kbd>HOME</kbd> &nbsp;<kbd class=k>ESC</kbd></td><td>地図にもどる（2回でタイトルへ）</td></tr>
+    <tr><td><kbd>PRESETS</kbd> &nbsp;<kbd class=k>&larr;</kbd> <kbd class=k>&rarr;</kbd></td><td>マスコン：右で力行、左でブレーキ</td></tr>
+    <tr><td><kbd>SELECT</kbd> &nbsp;<kbd class=k>&uarr;</kbd> <kbd class=k>&darr;</kbd></td><td>ノブ：地図で駅や路線を選ぶ、謎のダイヤル</td></tr>
+    <tr><td><kbd>SAVE</kbd> &nbsp;<kbd class=k>3</kbd></td><td>長押しで、進めない謎や運転をスキップ</td></tr>
+    <tr><td><kbd>ARP</kbd> <kbd>SEQ</kbd> &nbsp;<kbd class=k>4</kbd> <kbd class=k>5</kbd></td><td>戸閉め・レバーサ</td></tr>
+    <tr><td><kbd>FX</kbd> <kbd>SEL</kbd> <kbd>EDIT</kbd> &nbsp;<kbd class=k>7</kbd> <kbd class=k>8</kbd> <kbd class=k>-</kbd></td><td>列車の図面、指差喚呼、説明カード</td></tr>
+    <tr><td><kbd>REC</kbd> &nbsp;<kbd class=k>ENTER</kbd></td><td>警笛</td></tr>
+  </table>
+  <div>
+    <div class="box" style="--c: var(--mag)"><h3>鍵盤とノブ</h3>白鍵：中央は <kbd class=k>A</kbd>〜<kbd class=k>'</kbd>、両端は <kbd class=k>Z</kbd> <kbd class=k>X</kbd> と <kbd class=k>,</kbd> <kbd class=k>.</kbd> <kbd class=k>/</kbd>。黒鍵：<kbd class=k>Q</kbd>〜<kbd class=k>[</kbd>。ノブ（KNOB1〜4も）は上下にドラッグするか、ホイールで回します。Shiftを押しながらクリックすると、ボタンを押したままにできます。</div>
+    <div class="box" style="--c: var(--gold)"><h3>進行状況</h3>このブラウザに保存されます（実機と同じように）。FM-1で遊ぶには、<a href="https://github.com/MammothCheese/obscuraline/releases/latest">ダウンロード</a>してください（ファイル名が obscura-ja で始まる日本語版）。</div>
+  </div>
+</div>
+</main>
+
+<footer><div class="wrap">OBSCURA LINE はフリーソフトウェア（GPL-3.0）です。Mechanica Obscura、Dinghy、Felucca プラットフォームをもとに制作。「M-VAVE」「FM-1」は各社の商標です。本作はメーカーとは関係ありません。</div></footer>
+<script src="play/obscura_ja.js"></script>
+<script src="play/emu.js"></script>
+</body>
+</html>
