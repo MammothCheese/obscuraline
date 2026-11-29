@@ -1,0 +1,553 @@
+﻿no,when,where,kind,key,text,file,line
+1,The title screen,title menu,message,menu_newtag,NEW,content/script.txt,143
+2,The title screen,title menu,message,menu_continue,CONTINUE,content/script.txt,144
+3,The title screen,title menu,message,menu_new,NEW GAME,content/script.txt,145
+4,The title screen,title menu,message,menu_sure,PLAY AGAIN: ERASE,content/script.txt,146
+5,The title screen,title menu,message,menu_enoden,ENODEN,content/script.txt,147
+6,The title screen,title menu,message,menu_endless,ENDLESS,content/script.txt,148
+7,The title screen,title menu,message,menu_foot,KNOB choose  PLAY go,content/script.txt,149
+8,The title screen,title,message,title_begin,PLAY to begin,content/script.txt,275
+9,The title screen,interface,message,tut_power_t,POWER AND BRAKE,content/script.txt,265
+10,The title screen,interface,message,tut_power,PRESETS right: power. Left: brake. Middle: coast.,content/script.txt,266
+11,The title screen,interface,message,tut_limit_t,SPEED LIMITS,content/script.txt,267
+12,The title screen,interface,message,tut_limit,The round sign is the limit. The numbers next to it show upcoming changes.,content/script.txt,268
+13,The title screen,interface,message,tut_stop_t,THE NEXT STATION,content/script.txt,269
+14,The title screen,interface,message,tut_stop,Stop the front on the marker. Get as close as possible.,content/script.txt,270
+15,The title screen,interface,message,tut_score_t,THE SCORE,content/script.txt,271
+16,The title screen,interface,message,tut_score,"At the platform, you receive a score for your drive, F to S.",content/script.txt,272
+17,The title screen,interface,message,tut_foot,PLAY next,content/script.txt,273
+18,The title screen,game,in the code,mo_main.c,BRAKE,firmware/src/mo_main.c,319
+19,The title screen,game,in the code,mo_main.c,POWER,firmware/src/mo_main.c,320
+20,The title screen,game,in the code,mo_main.c,STOP   +10,firmware/src/mo_main.c,335
+21,The title screen,game,in the code,mo_main.c,TIME    +5,firmware/src/mo_main.c,336
+22,The title screen,game,in the code,mo_main.c,S,firmware/src/mo_main.c,338
+23,THE EMPTY STATION (KURO),prologue,title,title,THE EMPTY STATION,content/script.txt,330
+24,THE EMPTY STATION (KURO),prologue,story page before,prologue,Nobody had been to the station for years.,content/script.txt,332
+25,THE EMPTY STATION (KURO),prologue,story page before,prologue,There was no need. Nowhere to be. Nowhere to go.,content/script.txt,333
+26,THE EMPTY STATION (KURO),prologue,story page before,prologue,A world in stasis.,content/script.txt,334
+27,THE EMPTY STATION (KURO),prologue,story page before,prologue,But the door was unlocked.,content/script.txt,335
+28,THE EMPTY STATION (KURO),prologue,story page before,prologue,It seemed to be inviting you in.,content/script.txt,336
+29,I THE STATION SAFE (KURO),strongbox,numeral,numeral,I,content/script.txt,359
+30,I THE STATION SAFE (KURO),strongbox,title,title,THE STATION SAFE,content/script.txt,358
+31,I THE STATION SAFE (KURO),strongbox,story page before,strongbox,The station safe. You could crack it.,content/script.txt,366
+32,I THE STATION SAFE (KURO),strongbox,card heading,help_title,OPEN THE SAFE,content/script.txt,360
+33,I THE STATION SAFE (KURO),strongbox,card text,help,Find three numbers. Press SEL where the click is loudest.,content/script.txt,361
+34,I THE STATION SAFE (KURO),strongbox,card controls,controls,KNOB turn the dial  SEL keep a number  PLAY open,content/script.txt,362
+35,I THE STATION SAFE (KURO),strongbox,footer,footer,KNOB DIAL  SEL KEEP  PLAY OPEN,content/script.txt,363
+36,I THE STATION SAFE (KURO),everywhere,message,play_on,PLAY: On,content/script.txt,262
+37,I THE STATION SAFE (KURO),everywhere,message,home_again,HOME again: to the title,content/script.txt,263
+38,I THE STATION SAFE (KURO),puzzle cards,message,help_foot,PLAY go  SAVE held: skip,content/script.txt,264
+39,I THE STATION SAFE (KURO),puzzle cards,message,keep_holding,Keep holding: skip,content/script.txt,274
+40,I THE STATION SAFE (KURO),station safe,message,sf_now_left,Now turn left,content/script.txt,295
+41,I THE STATION SAFE (KURO),station safe,message,sf_now_right,Now right again,content/script.txt,296
+42,I THE STATION SAFE (KURO),station safe,message,sf_all_down,All wheels down,content/script.txt,297
+43,I THE STATION SAFE (KURO),station safe,message,sf_no_catch,Nothing catches,content/script.txt,298
+44,I THE STATION SAFE (KURO),station safe,message,sf_bolts_hold,The bolts hold,content/script.txt,299
+45,I THE STATION SAFE (KURO),station safe,message,sf_turn_right,Turn right >,content/script.txt,300
+46,I THE STATION SAFE (KURO),station safe,message,sf_turn_left,< Turn left,content/script.txt,301
+47,I THE STATION SAFE (KURO),station safe,message,sf_wheel,wheel,content/script.txt,302
+48,I THE STATION SAFE (KURO),station safe,message,sf_handle,PLAY: Handle,content/script.txt,303
+49,I THE STATION SAFE (KURO),station safe,in the code,g_safe.c,I,firmware/src/g_safe.c,197
+50,I THE STATION SAFE (KURO),station safe,in the code,g_safe.c,II,firmware/src/g_safe.c,197
+51,I THE STATION SAFE (KURO),station safe,in the code,g_safe.c,III,firmware/src/g_safe.c,197
+52,I THE STATION SAFE (KURO),station safe,in the code,g_safe.c,IV,firmware/src/g_safe.c,197
+53,I THE STATION SAFE (KURO),station safe,in the code,g_safe.c,V,firmware/src/g_safe.c,197
+54,I THE STATION SAFE (KURO),strongbox,plaque,word,CLEAR,content/script.txt,364
+55,I THE STATION SAFE (KURO),strongbox,story page after,strongbox,"Inside, a map of the line. Something seemed to be missing in the middle.",content/script.txt,367
+56,I THE STATION SAFE (KURO),map,message,map_ask_replay,REPLAY? PLAY AGAIN,content/script.txt,73
+57,I THE STATION SAFE (KURO),rewards,message,unlock_line,LINE OPEN TO,content/script.txt,176
+58,I THE STATION SAFE (KURO),map,message,map_locked,Solve the station first,content/script.txt,204
+59,I THE STATION SAFE (KURO),map,message,map_replay,PLAY replay,content/script.txt,205
+60,I THE STATION SAFE (KURO),map,message,map_solve,PLAY solve,content/script.txt,206
+61,I THE STATION SAFE (KURO),map,message,map_nothing,Nothing left here,content/script.txt,207
+62,I THE STATION SAFE (KURO),map,message,map_secret,A STATION WAKES BELOW,content/script.txt,209
+63,I THE STATION SAFE (KURO),map,message,map_foot,KNOB choose  PLAY go  FX train,content/script.txt,210
+64,I THE STATION SAFE (KURO),story line,station name,station lighthouse,KURO,content/lines.txt,76
+65,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,OBSCURA,firmware/src/mo_story.c,137
+66,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,LINE,firmware/src/mo_story.c,233
+67,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,DEV,firmware/src/mo_story.c,236
+68,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,NOT REACHED,firmware/src/mo_story.c,313
+69,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,RESTORED,firmware/src/mo_story.c,314
+70,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,PUZZLE,firmware/src/mo_story.c,315
+71,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,PUZZLES,firmware/src/mo_story.c,315
+72,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,BEST,firmware/src/mo_story.c,321
+73,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,PLAY,firmware/src/mo_story.c,331
+74,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,REC,firmware/src/mo_story.c,331
+75,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,KEYS,firmware/src/mo_story.c,331
+76,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,SEQ,firmware/src/mo_story.c,331
+77,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,ARP,firmware/src/mo_story.c,332
+78,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,TIME,firmware/src/mo_story.c,332
+79,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,SEL,firmware/src/mo_story.c,332
+80,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,FX,firmware/src/mo_story.c,333
+81,I THE STATION SAFE (KURO),map and story,in the code,mo_story.c,ENODEN,firmware/src/mo_story.c,640
+82,II THE KEY CABINET (KURO),cabinet,numeral,numeral,II,content/script.txt,392
+83,II THE KEY CABINET (KURO),cabinet,title,title,THE KEY CABINET,content/script.txt,391
+84,II THE KEY CABINET (KURO),cabinet,story page before,cabinet,The key cabinet. Its lock listens.,content/script.txt,398
+85,II THE KEY CABINET (KURO),cabinet,card heading,help_title,OPEN THE LOCK,content/script.txt,393
+86,II THE KEY CABINET (KURO),cabinet,card text,help,"Listen, then play each phrase back.",content/script.txt,394
+87,II THE KEY CABINET (KURO),cabinet,card controls,controls,C D E G A play back  PLAY hear again,content/script.txt,395
+88,II THE KEY CABINET (KURO),cabinet,footer,footer,KEYS PLAY BACK  PLAY AGAIN,content/script.txt,396
+89,II THE KEY CABINET (KURO),key cabinet,message,bd_song,SONG,content/script.txt,292
+90,II THE KEY CABINET (KURO),key cabinet,message,bd_your_turn,Your turn,content/script.txt,293
+91,II THE KEY CABINET (KURO),key cabinet,message,bd_again,Again...,content/script.txt,294
+92,II THE KEY CABINET (KURO),cabinet,plaque,word,CLEAR,content/script.txt,397
+93,II THE KEY CABINET (KURO),cabinet,story page after,cabinet,"The train's key. The cab wakes, inviting you to drive.",content/script.txt,399
+94,II THE KEY CABINET (KURO),rewards,message,unlock_key,PLAY drives any open line from the map.,content/script.txt,199
+95,II THE KEY CABINET (KURO),train blueprint,message,bp_voice,VOICE,content/script.txt,142
+96,II THE KEY CABINET (KURO),train blueprint,message,bp_foot,PLAY: BACK TO THE MAP,content/script.txt,165
+97,II THE KEY CABINET (KURO),train blueprint,message,bp_locked,?,content/script.txt,167
+98,II THE KEY CABINET (KURO),train blueprint,message,bp_synth,SYNTH,content/script.txt,168
+99,II THE KEY CABINET (KURO),train blueprint,message,bp_call,CALL,content/script.txt,169
+100,II THE KEY CABINET (KURO),train blueprint,message,bp_lights,LAMPS,content/script.txt,170
+101,II THE KEY CABINET (KURO),train blueprint,message,bp_whistle,WHISTLE,content/script.txt,171
+102,II THE KEY CABINET (KURO),train blueprint,message,bp_horn,HORN,content/script.txt,172
+103,II THE KEY CABINET (KURO),train blueprint,message,bp_stopwatch,WATCH,content/script.txt,173
+104,II THE KEY CABINET (KURO),train blueprint,message,bp_key,KEY,content/script.txt,174
+105,II THE KEY CABINET (KURO),train blueprint,message,bp_title,THE TRAIN,content/script.txt,175
+106,TO MERCURY (KURO to MERCURY),to_harbour,title,title,TO MERCURY,content/script.txt,497
+107,TO MERCURY (KURO to MERCURY),story line,line name,leg lighthouse_harbour,SHORE BRANCH,content/lines.txt,159
+108,TO MERCURY (KURO to MERCURY),to_harbour,story page before,to_harbour,The cab hums.,content/script.txt,503
+109,TO MERCURY (KURO to MERCURY),to_harbour,card heading,help_title,DRIVE,content/script.txt,498
+110,TO MERCURY (KURO to MERCURY),to_harbour,card text,help,Turn PRESETS right for power and left to brake. Stop on the marker.,content/script.txt,499
+111,TO MERCURY (KURO to MERCURY),to_harbour,card controls,controls,PRESETS power and brake  KEYS play along  SEQ reverser  ARP doors,content/script.txt,500
+112,TO MERCURY (KURO to MERCURY),to_harbour,footer,footer,PRESETS NOTCH  KEYS  GLO,content/script.txt,501
+113,TO MERCURY (KURO to MERCURY),driving,message,tr_go,TURN PRESETS TO DRIVE,content/script.txt,31
+114,TO MERCURY (KURO to MERCURY),driving,message,tr_rain,RAIN: WATCH YOUR BRAKES,content/script.txt,89
+115,TO MERCURY (KURO to MERCURY),driving,message,tr_prep_power,PLAY: POWER ON,content/script.txt,212
+116,TO MERCURY (KURO to MERCURY),driving,message,tr_prep_reverser,SEQ: REVERSER F,content/script.txt,213
+117,TO MERCURY (KURO to MERCURY),driving,message,tr_prep_doors,ARP: CLOSE DOORS,content/script.txt,217
+118,TO MERCURY (KURO to MERCURY),driving,message,tr_prep_closing,DOORS CLOSING,content/script.txt,218
+119,TO MERCURY (KURO to MERCURY),driving,message,tr_paused,PAUSED,content/script.txt,220
+120,TO MERCURY (KURO to MERCURY),driving,message,tr_resume,PLAY: On again,content/script.txt,221
+121,TO MERCURY (KURO to MERCURY),driving,message,tr_sb_stop,STOP,content/script.txt,222
+122,TO MERCURY (KURO to MERCURY),driving,message,tr_sb_events,EVENTS,content/script.txt,224
+123,TO MERCURY (KURO to MERCURY),driving,message,tr_sb_speed,SPEEDING,content/script.txt,226
+124,TO MERCURY (KURO to MERCURY),driving,message,tr_sb_eb,EMERG. BRAKE,content/script.txt,227
+125,TO MERCURY (KURO to MERCURY),driving,message,tr_sb_total,TOTAL,content/script.txt,228
+126,TO MERCURY (KURO to MERCURY),driving,message,tr_perfect,PERFECT,content/script.txt,253
+127,TO MERCURY (KURO to MERCURY),driving,message,tr_great,GREAT,content/script.txt,254
+128,TO MERCURY (KURO to MERCURY),driving,message,tr_good,GOOD,content/script.txt,255
+129,TO MERCURY (KURO to MERCURY),driving,message,tr_ok,OK,content/script.txt,256
+130,TO MERCURY (KURO to MERCURY),driving,message,tr_poor,POOR,content/script.txt,257
+131,TO MERCURY (KURO to MERCURY),driving,message,tr_overrun,OVERRUN,content/script.txt,258
+132,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,W,firmware/src/g_travel.c,1323
+133,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,ENDLESS,firmware/src/g_travel.c,1811
+134,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,NEON DEPARTURE,firmware/src/g_travel.c,1814
+135,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,NIGHT DRIVE HOME,firmware/src/g_travel.c,1814
+136,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,RAIN RUN,firmware/src/g_travel.c,1814
+137,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,CITY FUNK,firmware/src/g_travel.c,1814
+138,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,OUTRUN,firmware/src/g_travel.c,1814
+139,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,DUB TUNNEL,firmware/src/g_travel.c,1814
+140,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,ASCENT,firmware/src/g_travel.c,1814
+141,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,THE HEART,firmware/src/g_travel.c,1814
+142,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,THE BEACH,firmware/src/g_travel.c,1814
+143,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,CHERRY HOUSE,firmware/src/g_travel.c,1814
+144,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,LIGHTHOUSE,firmware/src/g_travel.c,1814
+145,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,SEASIDE TRAM,firmware/src/g_travel.c,1814
+146,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,FESTIVAL TRAM,firmware/src/g_travel.c,1814
+147,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,DRUMS,firmware/src/g_travel.c,1933
+148,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,BASS,firmware/src/g_travel.c,1933
+149,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,PADS,firmware/src/g_travel.c,1933
+150,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,ARP,firmware/src/g_travel.c,1933
+151,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,SONG:,firmware/src/g_travel.c,1957
+152,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,[SEL],firmware/src/g_travel.c,2399
+153,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,CUE,firmware/src/g_travel.c,2488
+154,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,CUES,firmware/src/g_travel.c,2488
+155,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,BEATS,firmware/src/g_travel.c,2491
+156,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,BEST,firmware/src/g_travel.c,2525
+157,TO MERCURY (KURO to MERCURY),driving,in the code,g_travel.c,NEW,firmware/src/g_travel.c,2529
+158,TO MERCURY (KURO to MERCURY),to_harbour,plaque,word,ARRIVED,content/script.txt,502
+159,TO MERCURY (KURO to MERCURY),story line,station name,station harbour,MERCURY,content/lines.txt,71
+160,III THE DRIVER'S WATCH (MERCURY),courier,numeral,numeral,III,content/script.txt,339
+161,III THE DRIVER'S WATCH (MERCURY),courier,title,title,THE DRIVER'S WATCH,content/script.txt,338
+162,III THE DRIVER'S WATCH (MERCURY),courier,story page before,courier,The driver's pocket watch is silent and stuck on 23:47.,content/script.txt,345
+163,III THE DRIVER'S WATCH (MERCURY),courier,card heading,help_title,REGULATE THE WATCH,content/script.txt,340
+164,III THE DRIVER'S WATCH (MERCURY),courier,card text,help,"Make the trace flat and single, with the power in the green.",content/script.txt,341
+165,III THE DRIVER'S WATCH (MERCURY),courier,card controls,controls,K1 speed  K2 balance  K3 power,content/script.txt,342
+166,III THE DRIVER'S WATCH (MERCURY),courier,footer,footer,K1 SPEED  K2 BALANCE  K3 POWER,content/script.txt,343
+167,III THE DRIVER'S WATCH (MERCURY),driver's watch,message,wt_title,TIMEGRAPHER,content/script.txt,32
+168,III THE DRIVER'S WATCH (MERCURY),driver's watch,message,wt_k1,SPEED,content/script.txt,33
+169,III THE DRIVER'S WATCH (MERCURY),driver's watch,message,wt_k2,BALANCE,content/script.txt,34
+170,III THE DRIVER'S WATCH (MERCURY),driver's watch,message,wt_k3,POWER,content/script.txt,35
+171,III THE DRIVER'S WATCH (MERCURY),driver's watch,message,wt_do1,K1: MAKE THE LINE FLAT,content/script.txt,36
+172,III THE DRIVER'S WATCH (MERCURY),driver's watch,message,wt_do2,K2: JOIN THE TWO LINES,content/script.txt,37
+173,III THE DRIVER'S WATCH (MERCURY),driver's watch,message,wt_do3,K3: POWER INTO THE GREEN,content/script.txt,38
+174,III THE DRIVER'S WATCH (MERCURY),driver's watch,message,wt_testing,HOLD IT STEADY...,content/script.txt,39
+175,III THE DRIVER'S WATCH (MERCURY),driver's watch,message,wt_done,MOVEMENT REGULATED,content/script.txt,40
+176,III THE DRIVER'S WATCH (MERCURY),courier,plaque,word,CLEAR,content/script.txt,344
+177,III THE DRIVER'S WATCH (MERCURY),courier,story page after,courier,Tick. Tock. Then it chimes a tune you don't know yet.,content/script.txt,346
+178,III THE DRIVER'S WATCH (MERCURY),rewards,message,unlock_stopwatch,Arrive with 0-10 s to spare: +5.,content/script.txt,200
+179,III THE DRIVER'S WATCH (MERCURY),driving,message,tr_sb_time,TIME,content/script.txt,223
+180,III THE DRIVER'S WATCH (MERCURY),driving,message,tr_on_time,ON TIME,content/script.txt,259
+181,III THE DRIVER'S WATCH (MERCURY),driving,message,tr_early,EARLY,content/script.txt,260
+182,III THE DRIVER'S WATCH (MERCURY),driving,message,tr_late,LATE,content/script.txt,261
+183,UP TO THE LOOP (MERCURY to PACIFIC),back_to_clockworks,title,title,UP TO THE LOOP,content/script.txt,506
+184,UP TO THE LOOP (MERCURY to PACIFIC),story line,line name,leg harbour_clockworks,SHORE BRANCH,content/lines.txt,142
+185,UP TO THE LOOP (MERCURY to PACIFIC),back_to_clockworks,story page before,back_to_clockworks,Morning on the branch.,content/script.txt,512
+186,UP TO THE LOOP (MERCURY to PACIFIC),back_to_clockworks,plaque,word,ARRIVED,content/script.txt,511
+187,UP TO THE LOOP (MERCURY to PACIFIC),story line,station name,station clockworks,PACIFIC,content/lines.txt,66
+188,IV THE FOG HORN (PACIFIC),patrol,numeral,numeral,IV,content/script.txt,371
+189,IV THE FOG HORN (PACIFIC),patrol,title,title,THE FOG HORN,content/script.txt,370
+190,IV THE FOG HORN (PACIFIC),patrol,story page before,patrol,"A train fog horn, out of tune. It doesn't sound right.",content/script.txt,377
+191,IV THE FOG HORN (PACIFIC),patrol,card heading,help_title,TUNE THE HORN,content/script.txt,372
+192,IV THE FOG HORN (PACIFIC),patrol,card text,help,Turn each knob until its throb stops.,content/script.txt,373
+193,IV THE FOG HORN (PACIFIC),patrol,card controls,controls,K1-K4 tune reeds 1-4  C-F true notes  PLAY sound the horn,content/script.txt,374
+194,IV THE FOG HORN (PACIFIC),patrol,footer,footer,K1-K4 TUNE  C-F TRUE  PLAY,content/script.txt,375
+195,IV THE FOG HORN (PACIFIC),fog horn,message,rd_ok,TUNING CONFIRMED,content/script.txt,304
+196,IV THE FOG HORN (PACIFIC),fog horn,message,rd_refused,TUNING REFUSED,content/script.txt,305
+197,IV THE FOG HORN (PACIFIC),patrol,plaque,word,CLEAR,content/script.txt,376
+198,IV THE FOG HORN (PACIFIC),patrol,story page after,patrol,Something answers from the dark.,content/script.txt,378
+199,IV THE FOG HORN (PACIFIC),rewards,message,unlock_horn,REC at horn points: +1.,content/script.txt,201
+200,IV THE FOG HORN (PACIFIC),driving,message,tr_horn_work,FOX AHEAD: REC HORN,content/script.txt,65
+201,IV THE FOG HORN (PACIFIC),driving,message,tr_horn_people,PEOPLE AHEAD: REC HORN,content/script.txt,66
+202,IV THE FOG HORN (PACIFIC),driving,message,tr_horn_curve,BLIND CURVE: REC HORN,content/script.txt,67
+203,IV THE FOG HORN (PACIFIC),driving,message,tr_horn_deer,DEER AHEAD: REC HORN,content/script.txt,68
+204,IV THE FOG HORN (PACIFIC),driving,message,tr_horn_ok1,+1 Fox clear,content/script.txt,69
+205,IV THE FOG HORN (PACIFIC),driving,message,tr_horn_ok2,+1 They wave,content/script.txt,70
+206,IV THE FOG HORN (PACIFIC),driving,message,tr_horn_ok3,+1 All clear,content/script.txt,71
+207,IV THE FOG HORN (PACIFIC),driving,message,tr_horn_ok4,+1 Deer clear,content/script.txt,72
+208,IV THE FOG HORN (PACIFIC),driving,message,tr_no_horn,-1 NO HORN,content/script.txt,244
+209,TO MERIDIAN (PACIFIC to MERIDIAN),to_kawabe,title,title,TO MERIDIAN,content/script.txt,515
+210,TO MERIDIAN (PACIFIC to MERIDIAN),story line,line name,leg clockworks_kawabe,OBSCURA LINE,content/lines.txt,175
+211,TO MERIDIAN (PACIFIC to MERIDIAN),to_kawabe,story page before,to_kawabe,"Meridian's lights, out of the dusk.",content/script.txt,521
+212,TO MERIDIAN (PACIFIC to MERIDIAN),to_kawabe,plaque,word,ARRIVED,content/script.txt,520
+213,TO MERIDIAN (PACIFIC to MERIDIAN),story line,station name,station kawabe,MERIDIAN,content/lines.txt,81
+214,V THE DEPARTURE JINGLE (MERIDIAN),music_box,numeral,numeral,V,content/script.txt,349
+215,V THE DEPARTURE JINGLE (MERIDIAN),music_box,title,title,THE DEPARTURE JINGLE,content/script.txt,348
+216,V THE DEPARTURE JINGLE (MERIDIAN),music_box,story page before,music_box,A music box. Half its pins are gone. You listen to the ghost.,content/script.txt,356
+217,V THE DEPARTURE JINGLE (MERIDIAN),music_box,card heading,help_title,RE-PIN THE SONG,content/script.txt,350
+218,V THE DEPARTURE JINGLE (MERIDIAN),music_box,card text,help,"Set the missing pins, then press PLAY to crank.",content/script.txt,351
+219,V THE DEPARTURE JINGLE (MERIDIAN),music_box,card controls,controls,KNOB choose a row  KEYS set a pin  REC hum the tune  PLAY crank,content/script.txt,352
+220,V THE DEPARTURE JINGLE (MERIDIAN),music_box,footer,footer,KNOB ROW  KEYS PIN  REC HUM,content/script.txt,353
+221,V THE DEPARTURE JINGLE (MERIDIAN),music box,message,mb_row,ROW,content/script.txt,287
+222,V THE DEPARTURE JINGLE (MERIDIAN),music box,message,mb_true,TRUE,content/script.txt,288
+223,V THE DEPARTURE JINGLE (MERIDIAN),music box,message,mb_memory,Humming the old tune...,content/script.txt,289
+224,V THE DEPARTURE JINGLE (MERIDIAN),music box,message,mb_old_pin,"An old pin, fast",content/script.txt,290
+225,V THE DEPARTURE JINGLE (MERIDIAN),music box,message,mb_missing,Missing: hum it,content/script.txt,291
+226,V THE DEPARTURE JINGLE (MERIDIAN),music box,in the code,g_musicbox.c,C,firmware/src/g_musicbox.c,16
+227,V THE DEPARTURE JINGLE (MERIDIAN),music box,in the code,g_musicbox.c,D,firmware/src/g_musicbox.c,16
+228,V THE DEPARTURE JINGLE (MERIDIAN),music box,in the code,g_musicbox.c,E,firmware/src/g_musicbox.c,16
+229,V THE DEPARTURE JINGLE (MERIDIAN),music box,in the code,g_musicbox.c,F,firmware/src/g_musicbox.c,16
+230,V THE DEPARTURE JINGLE (MERIDIAN),music box,in the code,g_musicbox.c,G,firmware/src/g_musicbox.c,16
+231,V THE DEPARTURE JINGLE (MERIDIAN),music box,in the code,g_musicbox.c,A,firmware/src/g_musicbox.c,16
+232,V THE DEPARTURE JINGLE (MERIDIAN),music box,in the code,g_musicbox.c,B,firmware/src/g_musicbox.c,16
+233,V THE DEPARTURE JINGLE (MERIDIAN),music_box,plaque,word,CLEAR,content/script.txt,354
+234,V THE DEPARTURE JINGLE (MERIDIAN),music_box,story page after,music_box,The old station chime.,content/script.txt,355
+235,V THE DEPARTURE JINGLE (MERIDIAN),your melody,message,sig_key,In D minor: every key fits,content/script.txt,124
+236,V THE DEPARTURE JINGLE (MERIDIAN),your melody,message,sig_hearing,"Its song, as it will be",content/script.txt,125
+237,V THE DEPARTURE JINGLE (MERIDIAN),your melody,message,sig_ask,Keep this melody? SEL again.,content/script.txt,126
+238,V THE DEPARTURE JINGLE (MERIDIAN),your melody,message,sig_sure,SEL keep it  REC start again,content/script.txt,127
+239,V THE DEPARTURE JINGLE (MERIDIAN),your melody,message,sig_foot,PLAY hear  REC again  SEL keep,content/script.txt,128
+240,V THE DEPARTURE JINGLE (MERIDIAN),your melody,message,sig_help,Keys write it. PLAY hears its song. REC: again. SEL keeps it.,content/script.txt,129
+241,V THE DEPARTURE JINGLE (MERIDIAN),your melody,message,sig_title,YOUR MELODY,content/script.txt,130
+242,V THE DEPARTURE JINGLE (MERIDIAN),rewards,message,unlock_synth,KEYS play along. On the beat in breaks: +5.,content/script.txt,177
+243,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_zone_hint2,In time with the beat,content/script.txt,114
+244,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_zone_cruise,CRUISE: THE LINE HOLDS SPEED,content/script.txt,115
+245,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_zone_back,BACK IN CONTROL,content/script.txt,116
+246,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_prep_listen,LISTEN...,content/script.txt,214
+247,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_prep_copy,PLAY IT BACK: KEYS,content/script.txt,215
+248,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_prep_again,AGAIN...,content/script.txt,216
+249,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_music_on,MUSIC ON,content/script.txt,219
+250,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_sb_zone,ZONE,content/script.txt,225
+251,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_zone_in,INTO THE ZONE,content/script.txt,229
+252,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_zone_hint,Play a melody on the keys,content/script.txt,230
+253,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_zone_tag,IN THE ZONE,content/script.txt,231
+254,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_zone_out,IN THE ZONE,content/script.txt,232
+255,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_zone_pass,THE ZONE PASSES,content/script.txt,233
+256,V THE DEPARTURE JINGLE (MERIDIAN),driving,message,tr_music_off,MUSIC OFF,content/script.txt,234
+257,TO CHROME (MERIDIAN to CHROME),to_archive,title,title,TO CHROME,content/script.txt,524
+258,TO CHROME (MERIDIAN to CHROME),story line,line name,leg kawabe_archive,OBSCURA LINE,content/lines.txt,190
+259,TO CHROME (MERIDIAN to CHROME),to_archive,story page before,to_archive,Departures: one train a night. --:--,content/script.txt,530
+260,TO CHROME (MERIDIAN to CHROME),to_archive,plaque,word,ARRIVED,content/script.txt,529
+261,TO CHROME (MERIDIAN to CHROME),story line,station name,station archive,CHROME,content/lines.txt,86
+262,VI THE DRIVER'S LOG (CHROME),margins,numeral,numeral,VI,content/script.txt,383
+263,VI THE DRIVER'S LOG (CHROME),margins,title,title,THE DRIVER'S LOG,content/script.txt,380
+264,VI THE DRIVER'S LOG (CHROME),margins,story page before,margins,A cipher hiding a message for the right person.,content/script.txt,381
+265,VI THE DRIVER'S LOG (CHROME),margins,card heading,help_title,READ THE LOG,content/script.txt,384
+266,VI THE DRIVER'S LOG (CHROME),margins,card text,help,Turn each wheel until the words read.,content/script.txt,385
+267,VI THE DRIVER'S LOG (CHROME),margins,card controls,controls,K1 wheel I  K2 wheel II  K3 wheel III,content/script.txt,386
+268,VI THE DRIVER'S LOG (CHROME),margins,footer,footer,K1 I  K2 II  K3 III,content/script.txt,387
+269,VI THE DRIVER'S LOG (CHROME),driver's log,cipher message,message,THE CLOCK RUNS SLOW,content/puzzles.txt,117
+270,VI THE DRIVER'S LOG (CHROME),driver's log,cipher message,message,TIME IS FROZEN,content/puzzles.txt,118
+271,VI THE DRIVER'S LOG (CHROME),driver's log,cipher message,message,TIME IS A LOOP,content/puzzles.txt,119
+272,VI THE DRIVER'S LOG (CHROME),driver's log,cipher message,message,THE BEATING HEART,content/puzzles.txt,120
+273,VI THE DRIVER'S LOG (CHROME),driver's log,cipher message,message,THE HOUR IS LATE,content/puzzles.txt,121
+274,VI THE DRIVER'S LOG (CHROME),driver's log,in the code,g_cipher.c,THE,firmware/src/g_cipher.c,7
+275,VI THE DRIVER'S LOG (CHROME),driver's log,in the code,g_cipher.c,AT,firmware/src/g_cipher.c,8
+276,VI THE DRIVER'S LOG (CHROME),driver's log,in the code,g_cipher.c,A,firmware/src/g_cipher.c,34
+277,VI THE DRIVER'S LOG (CHROME),driver's log,in the code,g_cipher.c,OK,firmware/src/g_cipher.c,104
+278,VI THE DRIVER'S LOG (CHROME),margins,plaque,word,CLEAR,content/script.txt,388
+279,VI THE DRIVER'S LOG (CHROME),margins,story page after,margins,You ponder the message.,content/script.txt,382
+280,VI THE DRIVER'S LOG (CHROME),rewards,message,unlock_call,SEL at yellow speed boards: +1.,content/script.txt,203
+281,VI THE DRIVER'S LOG (CHROME),driving,message,tr_cue_check,CHECK,content/script.txt,242
+282,VI THE DRIVER'S LOG (CHROME),driving,message,tr_no_call,-1 NO CALL,content/script.txt,245
+283,VI THE DRIVER'S LOG (CHROME),driving,message,tr_too_fast,-1 TOO FAST,content/script.txt,246
+284,VI THE DRIVER'S LOG (CHROME),driving,message,tr_check_ok,+1 CHECK OK,content/script.txt,247
+285,TO LIBERTY (CHROME to LIBERTY),to_observatory,title,title,TO LIBERTY,content/script.txt,533
+286,TO LIBERTY (CHROME to LIBERTY),story line,line name,leg archive_observatory,OBSCURA LINE,content/lines.txt,206
+287,TO LIBERTY (CHROME to LIBERTY),to_observatory,story page before,to_observatory,"In the dark of the tunnel, the message keeps turning over in your mind.",content/script.txt,539
+288,TO LIBERTY (CHROME to LIBERTY),to_observatory,plaque,word,ARRIVED,content/script.txt,538
+289,TO LIBERTY (CHROME to LIBERTY),story line,station name,station observatory,LIBERTY,content/lines.txt,91
+290,VII THE SIGNAL CONTROL (LIBERTY),signal_control,numeral,numeral,VII,content/script.txt,546
+291,VII THE SIGNAL CONTROL (LIBERTY),signal_control,title,title,THE SIGNAL CONTROL,content/script.txt,542
+292,VII THE SIGNAL CONTROL (LIBERTY),signal_control,story page before,signal_control,One screen still glows. Every route unset.,content/script.txt,543
+293,VII THE SIGNAL CONTROL (LIBERTY),signal_control,card heading,help_title,SET THE ROUTE,content/script.txt,547
+294,VII THE SIGNAL CONTROL (LIBERTY),signal_control,card text,help,Route the train to the gold platform.,content/script.txt,548
+295,VII THE SIGNAL CONTROL (LIBERTY),signal_control,card controls,controls,C-A throw levers 1-6  PLAY run the train,content/script.txt,549
+296,VII THE SIGNAL CONTROL (LIBERTY),signal_control,footer,footer,C-A LEVERS  PLAY RUN,content/script.txt,550
+297,VII THE SIGNAL CONTROL (LIBERTY),signal control,message,sw_route,ROUTE,content/script.txt,179
+298,VII THE SIGNAL CONTROL (LIBERTY),signal control,message,sw_to,TO PLATFORM,content/script.txt,180
+299,VII THE SIGNAL CONTROL (LIBERTY),signal control,message,sw_clear,ROUTE CLEAR,content/script.txt,181
+300,VII THE SIGNAL CONTROL (LIBERTY),signal control,message,sw_blocked,BLOCKED,content/script.txt,182
+301,VII THE SIGNAL CONTROL (LIBERTY),signal control,message,sw_wrong,WRONG PLATFORM,content/script.txt,183
+302,VII THE SIGNAL CONTROL (LIBERTY),signal_control,plaque,word,CLEAR,content/script.txt,551
+303,VII THE SIGNAL CONTROL (LIBERTY),signal_control,story page after,signal_control,Signals clear.,content/script.txt,544
+304,VII THE SIGNAL CONTROL (LIBERTY),signal_control,story page after,signal_control,"A vintage tram, varnish and brass, waiting by the sea. The bells are yours.",content/script.txt,545
+305,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),to_summit,title,title,THE SEASIDE TRAM,content/script.txt,554
+306,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),story line,line name,leg observatory_summit,SEASIDE TRAM,content/lines.txt,224
+307,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),to_summit,card heading,help_title,RING THE BELLS,content/script.txt,555
+308,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),to_summit,card text,help,"Ring each bell as it reaches the line, on the beat.",content/script.txt,556
+309,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),to_summit,card controls,controls,C D E bells,content/script.txt,557
+310,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),to_summit,footer,footer,KEYS BELLS,content/script.txt,558
+311,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),rides,message,rh_along,Play along,content/script.txt,75
+312,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),rides,message,rh_lanterns,LANTERNS,content/script.txt,84
+313,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),rides,message,rh_tram_go,THE TRAM SETS OFF,content/script.txt,85
+314,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),rides,message,rh_fest_go,THE FESTIVAL BEGINS,content/script.txt,87
+315,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),rides,message,rh_perfect,PERFECT,content/script.txt,190
+316,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),rides,message,rh_good,GOOD,content/script.txt,191
+317,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),rides,message,rh_ok,OK,content/script.txt,192
+318,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),rides,message,rh_miss,MISS,content/script.txt,193
+319,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),rides,message,rh_combo,COMBO,content/script.txt,194
+320,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),rides,message,rh_to_pass,to pass,content/script.txt,195
+321,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),rides,message,rh_ready,Get ready,content/script.txt,196
+322,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),rides,message,rh_again,Again: from the top,content/script.txt,197
+323,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),to_summit,plaque,word,CLEAR,content/script.txt,559
+324,THE SEASIDE TRAM (LIBERTY to CRESCENT BAY),story line,station name,station summit,CRESCENT BAY,content/lines.txt,96
+325,VIII THE EXCHANGE (CRESCENT BAY),exchange,numeral,numeral,VIII,content/script.txt,478
+326,VIII THE EXCHANGE (CRESCENT BAY),exchange,title,title,THE EXCHANGE,content/script.txt,477
+327,VIII THE EXCHANGE (CRESCENT BAY),exchange,story page before,exchange,Crescent Bay's old exchange. Every station cut off from the rest.,content/script.txt,484
+328,VIII THE EXCHANGE (CRESCENT BAY),exchange,card heading,help_title,PATCH THE LINES,content/script.txt,479
+329,VIII THE EXCHANGE (CRESCENT BAY),exchange,card text,help,Patch each line to the station that sounds the same.,content/script.txt,480
+330,VIII THE EXCHANGE (CRESCENT BAY),exchange,card controls,controls,WHITE KEYS hear a line  BLACK KEYS hear a station  HOLD both patch  PLAY test,content/script.txt,481
+331,VIII THE EXCHANGE (CRESCENT BAY),exchange,footer,footer,HOLD WHITE+BLACK  PLAY TEST,content/script.txt,482
+332,VIII THE EXCHANGE (CRESCENT BAY),exchange,message,ex_board,BOARD,content/script.txt,90
+333,VIII THE EXCHANGE (CRESCENT BAY),exchange,message,ex_all,PATCH EVERY LINE FIRST,content/script.txt,92
+334,VIII THE EXCHANGE (CRESCENT BAY),exchange,message,ex_done,EVERY LINE THROUGH,content/script.txt,93
+335,VIII THE EXCHANGE (CRESCENT BAY),exchange,message,ex_through,THROUGH,content/script.txt,94
+336,VIII THE EXCHANGE (CRESCENT BAY),exchange,message,ex_white,WHITE: LINE,content/script.txt,95
+337,VIII THE EXCHANGE (CRESCENT BAY),exchange,message,ex_black,BLACK: STATION,content/script.txt,96
+338,VIII THE EXCHANGE (CRESCENT BAY),exchange,in the code,g_exchange.c,KUR,firmware/src/g_exchange.c,14
+339,VIII THE EXCHANGE (CRESCENT BAY),exchange,in the code,g_exchange.c,MER,firmware/src/g_exchange.c,14
+340,VIII THE EXCHANGE (CRESCENT BAY),exchange,in the code,g_exchange.c,PAC,firmware/src/g_exchange.c,14
+341,VIII THE EXCHANGE (CRESCENT BAY),exchange,in the code,g_exchange.c,CHR,firmware/src/g_exchange.c,14
+342,VIII THE EXCHANGE (CRESCENT BAY),exchange,in the code,g_exchange.c,LIB,firmware/src/g_exchange.c,14
+343,VIII THE EXCHANGE (CRESCENT BAY),exchange,in the code,g_exchange.c,OLY,firmware/src/g_exchange.c,14
+344,VIII THE EXCHANGE (CRESCENT BAY),exchange,in the code,g_exchange.c,AVA,firmware/src/g_exchange.c,14
+345,VIII THE EXCHANGE (CRESCENT BAY),exchange,in the code,g_exchange.c,UNI,firmware/src/g_exchange.c,14
+346,VIII THE EXCHANGE (CRESCENT BAY),exchange,in the code,g_exchange.c,OF,firmware/src/g_exchange.c,192
+347,VIII THE EXCHANGE (CRESCENT BAY),exchange,plaque,word,CLEAR,content/script.txt,483
+348,VIII THE EXCHANGE (CRESCENT BAY),exchange,story page after,exchange,LINES RESTORED. THE CAB HEARS THEM ALL: NEW VOICES.,content/script.txt,485
+349,VIII THE EXCHANGE (CRESCENT BAY),rewards,message,unlock_voice,SEQ changes the synth's voice.,content/script.txt,141
+350,VIII THE EXCHANGE (CRESCENT BAY),driving,message,tr_voice_saw,VOICE: SAW,content/script.txt,135
+351,VIII THE EXCHANGE (CRESCENT BAY),driving,message,tr_voice_glass,VOICE: GLASS,content/script.txt,136
+352,VIII THE EXCHANGE (CRESCENT BAY),driving,message,tr_voice_pwm,VOICE: PWM,content/script.txt,137
+353,VIII THE EXCHANGE (CRESCENT BAY),driving,message,tr_voice_brass,VOICE: BRASS,content/script.txt,138
+354,VIII THE EXCHANGE (CRESCENT BAY),driving,message,tr_voice_epiano,VOICE: E.PIANO,content/script.txt,139
+355,VIII THE EXCHANGE (CRESCENT BAY),driving,message,tr_voice_choir,VOICE: CHOIR,content/script.txt,140
+356,TO AVALON (LIBERTY to AVALON),to_depot,title,title,TO AVALON,content/script.txt,562
+357,TO AVALON (LIBERTY to AVALON),story line,line name,leg observatory_depot,OBSCURA LINE,content/lines.txt,243
+358,TO AVALON (LIBERTY to AVALON),to_depot,story page before,to_depot,The depot doors stand open.,content/script.txt,568
+359,TO AVALON (LIBERTY to AVALON),to_depot,plaque,word,ARRIVED,content/script.txt,567
+360,TO AVALON (LIBERTY to AVALON),story line,station name,station depot,AVALON,content/lines.txt,101
+361,IX THE STRANGE DEVICE (AVALON),ring_door,numeral,numeral,IX,content/script.txt,403
+362,IX THE STRANGE DEVICE (AVALON),ring_door,title,title,THE STRANGE DEVICE,content/script.txt,402
+363,IX THE STRANGE DEVICE (AVALON),ring_door,story page before,ring_door,"In the depot's back wall, a panel with four rings. You examine it.",content/script.txt,409
+364,IX THE STRANGE DEVICE (AVALON),ring_door,card heading,help_title,OPEN THE DOOR,content/script.txt,404
+365,IX THE STRANGE DEVICE (AVALON),ring_door,card text,help,Drop the ball to the centre. Each knob turns two rings.,content/script.txt,405
+366,IX THE STRANGE DEVICE (AVALON),ring_door,card controls,controls,K1 outer ring  K2 second ring  K3 third ring  K4 inner ring,content/script.txt,406
+367,IX THE STRANGE DEVICE (AVALON),ring_door,footer,footer,K1-K4 RINGS,content/script.txt,407
+368,IX THE STRANGE DEVICE (AVALON),ring_door,plaque,word,CLEAR,content/script.txt,408
+369,IX THE STRANGE DEVICE (AVALON),ring_door,story page after,ring_door,Something turning and the distant sound of flowing sand.,content/script.txt,410
+370,IX THE STRANGE DEVICE (AVALON),ring_door,story page after,ring_door,"BELOW PACIFIC, THE HEART.",content/script.txt,411
+371,IX THE STRANGE DEVICE (AVALON),rewards,message,unlock_whistle,ARP at W boards: +1.,content/script.txt,178
+372,IX THE STRANGE DEVICE (AVALON),driving,message,tr_cue_whistle,WHISTLE [ARP],content/script.txt,241
+373,IX THE STRANGE DEVICE (AVALON),driving,message,tr_whistle_ok,+1 WHISTLE,content/script.txt,248
+374,IX THE STRANGE DEVICE (AVALON),driving,message,tr_no_whistle,-1 NO WHISTLE,content/script.txt,249
+375,TO UNION (AVALON to UNION),to_sakurazaka,title,title,TO UNION,content/script.txt,582
+376,TO UNION (AVALON to UNION),story line,line name,leg depot_sakurazaka,OBSCURA LINE,content/lines.txt,259
+377,TO UNION (AVALON to UNION),to_sakurazaka,story page before,to_sakurazaka,Cherries in full flower.,content/script.txt,588
+378,TO UNION (AVALON to UNION),to_sakurazaka,plaque,word,ARRIVED,content/script.txt,587
+379,TO UNION (AVALON to UNION),story line,station name,station sakurazaka,UNION,content/lines.txt,106
+380,X THE DEPOT YARD (UNION),depot_yard,numeral,numeral,X,content/script.txt,572
+381,X THE DEPOT YARD (UNION),depot_yard,title,title,THE DEPOT YARD,content/script.txt,571
+382,X THE DEPOT YARD (UNION),depot_yard,story page before,depot_yard,MAKE UP THE FESTIVAL TRAM. - THE FOREMAN,content/script.txt,578
+383,X THE DEPOT YARD (UNION),depot_yard,card heading,help_title,MAKE UP THE TRAIN,content/script.txt,573
+384,X THE DEPOT YARD (UNION),depot_yard,card text,help,Make siding A match the train shown.,content/script.txt,574
+385,X THE DEPOT YARD (UNION),depot_yard,card controls,controls,K1 choose a siding  K2 how many  SEL pull out  FX push in,content/script.txt,575
+386,X THE DEPOT YARD (UNION),depot_yard,footer,footer,K1 K2  SEL PULL  FX PUSH,content/script.txt,576
+387,X THE DEPOT YARD (UNION),depot yard,message,sh_pull_n,SEL: Pull out,content/script.txt,118
+388,X THE DEPOT YARD (UNION),depot yard,message,sh_push_n,FX: Push into,content/script.txt,119
+389,X THE DEPOT YARD (UNION),depot yard,message,sh_make,MAKE UP IN A:,content/script.txt,184
+390,X THE DEPOT YARD (UNION),depot yard,message,sh_moves,moves,content/script.txt,186
+391,X THE DEPOT YARD (UNION),depot yard,message,sh_not_there,NOT ENOUGH WAGONS,content/script.txt,187
+392,X THE DEPOT YARD (UNION),depot yard,message,sh_head_full,HEADSHUNT FULL,content/script.txt,188
+393,X THE DEPOT YARD (UNION),depot yard,message,sh_full,SIDING FULL,content/script.txt,189
+394,X THE DEPOT YARD (UNION),depot_yard,plaque,word,CLEAR,content/script.txt,577
+395,X THE DEPOT YARD (UNION),depot_yard,story page after,depot_yard,"A festival tram, made up and hung with lanterns.",content/script.txt,579
+396,THE FESTIVAL TRAM (UNION to OLYMPIA),to_olympia,title,title,THE FESTIVAL TRAM,content/script.txt,591
+397,THE FESTIVAL TRAM (UNION to OLYMPIA),story line,line name,leg sakurazaka_olympia,FESTIVAL LINE,content/lines.txt,294
+398,THE FESTIVAL TRAM (UNION to OLYMPIA),to_olympia,card heading,help_title,DRUM THE LINE,content/script.txt,592
+399,THE FESTIVAL TRAM (UNION to OLYMPIA),to_olympia,card text,help,"Hit each drum as it reaches the line, on the beat.",content/script.txt,593
+400,THE FESTIVAL TRAM (UNION to OLYMPIA),to_olympia,card controls,controls,C big drum  D small drum  E rim,content/script.txt,594
+401,THE FESTIVAL TRAM (UNION to OLYMPIA),to_olympia,footer,footer,KEYS C-E DRUMS,content/script.txt,595
+402,THE FESTIVAL TRAM (UNION to OLYMPIA),to_olympia,plaque,word,CLEAR,content/script.txt,596
+403,THE FESTIVAL TRAM (UNION to OLYMPIA),story line,station name,station olympia,OLYMPIA,content/lines.txt,111
+404,XI THE NEGATIVE (OLYMPIA),negative,numeral,numeral,XI,content/script.txt,467
+405,XI THE NEGATIVE (OLYMPIA),negative,title,title,THE NEGATIVE,content/script.txt,466
+406,XI THE NEGATIVE (OLYMPIA),negative,story page before,negative,"In Olympia's old waiting room, a box of glass negatives.",content/script.txt,473
+407,XI THE NEGATIVE (OLYMPIA),negative,card heading,help_title,PRINT THE PHOTO,content/script.txt,468
+408,XI THE NEGATIVE (OLYMPIA),negative,card text,help,"Develop the negative, then sharpen the print.",content/script.txt,469
+409,XI THE NEGATIVE (OLYMPIA),negative,card controls,controls,K1 exposure  K2 focus  K3 contrast  K4 development,content/script.txt,470
+410,XI THE NEGATIVE (OLYMPIA),negative,footer,footer,K1 EXP  K2 FOC  K3 CON  K4 DEV,content/script.txt,471
+411,XI THE NEGATIVE (OLYMPIA),the negative,message,ph_k1,EXPOSURE,content/script.txt,58
+412,XI THE NEGATIVE (OLYMPIA),the negative,message,ph_k2,FOCUS,content/script.txt,59
+413,XI THE NEGATIVE (OLYMPIA),the negative,message,ph_k3,CONTRAST,content/script.txt,60
+414,XI THE NEGATIVE (OLYMPIA),the negative,message,ph_k4,DEVELOP,content/script.txt,61
+415,XI THE NEGATIVE (OLYMPIA),the negative,message,ph_done1,"OLYMPIA, LONG AGO",content/script.txt,63
+416,XI THE NEGATIVE (OLYMPIA),the negative,message,ph_done2,A SIGN: SHINZO.,content/script.txt,64
+417,XI THE NEGATIVE (OLYMPIA),the negative,in the code,g_photo.c,SHINZO,firmware/src/g_photo.c,88
+418,XI THE NEGATIVE (OLYMPIA),negative,plaque,word,CLEAR,content/script.txt,472
+419,XI THE NEGATIVE (OLYMPIA),negative,story page after,negative,A sign on the platform: SHINZO. THE HEART. There is no sign there now.,content/script.txt,474
+420,XI THE NEGATIVE (OLYMPIA),rewards,message,unlock_lights,FX when a train comes the other way: +1.,content/script.txt,202
+421,XI THE NEGATIVE (OLYMPIA),driving,message,tr_cue_dim,DIM [FX],content/script.txt,238
+422,XI THE NEGATIVE (OLYMPIA),driving,message,tr_cue_bright,BRIGHT [FX],content/script.txt,239
+423,XI THE NEGATIVE (OLYMPIA),driving,message,tr_dimmed,+1 DIMMED,content/script.txt,250
+424,XI THE NEGATIVE (OLYMPIA),driving,message,tr_glare,-1 GLARE,content/script.txt,251
+425,XI THE NEGATIVE (OLYMPIA),driving,message,tr_lights_low,-1 LIGHTS LOW,content/script.txt,252
+426,HOME TO AKARI (UNION to AKARI HEIGHTS),to_shinmachi,title,title,HOME TO AKARI,content/script.txt,599
+427,HOME TO AKARI (UNION to AKARI HEIGHTS),story line,line name,leg sakurazaka_shinmachi,OBSCURA LINE,content/lines.txt,276
+428,HOME TO AKARI (UNION to AKARI HEIGHTS),to_shinmachi,story page before,to_shinmachi,Every signal clears ahead of you.,content/script.txt,605
+429,HOME TO AKARI (UNION to AKARI HEIGHTS),to_shinmachi,plaque,word,ARRIVED,content/script.txt,604
+430,HOME TO AKARI (UNION to AKARI HEIGHTS),story line,station name,station shinmachi,AKARI HEIGHTS,content/lines.txt,61
+431,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost_signal,numeral,numeral,XII,content/script.txt,458
+432,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost_signal,title,title,THE GHOST SIGNAL,content/script.txt,455
+433,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost_signal,story page before,ghost_signal,Akari Heights' signal box. The receiver hums with four decades at once.,content/script.txt,456
+434,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost_signal,card heading,help_title,FIND THE CONVERSATION,content/script.txt,459
+435,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost_signal,card text,help,Tune one conversation across the decades.,content/script.txt,460
+436,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost_signal,card controls,controls,K1 the 1920s  K2 the 1950s  K3 the 1980s  K4 the 2010s  PLAY link,content/script.txt,461
+437,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost_signal,footer,footer,K1-K4 DECADES  PLAY LINK,content/script.txt,462
+438,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_a0,1924 BOX 7: A TRAIN IS ON MY LINE. NONE IS DUE.,content/script.txt,41
+439,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_a1,1926 BOX 3: COAL TRAIN LATE. FROST AT THE POINTS.,content/script.txt,42
+440,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_a2,1929 BOX 9: THE STATIONMASTER RETIRES FRIDAY.,content/script.txt,43
+441,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_b0,1958 BOX 7: THE TRAIN YOU SAW IN 1924 PASSED AGAIN.,content/script.txt,44
+442,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_b1,1953 BOX 2: NEW SIGNALS FITTED. ALL WORKING.,content/script.txt,45
+443,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_b2,1961 BOX 5: CRICKET SCORE PLEASE. OVER.,content/script.txt,46
+444,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_c0,1987 BOX 7: IT STOPS HERE NOW. IT ASKS FOR A DRIVER.,content/script.txt,47
+445,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_c1,1984 BOX 1: THE LINE CLOSES AT MONTH END.,content/script.txt,48
+446,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_c2,1989 BOX 4: VANDALS AT THE DEPOT AGAIN.,content/script.txt,49
+447,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_d0,2016 BOX 7: TELL IT A DRIVER IS COMING.,content/script.txt,50
+448,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_d1,2012 BOX 8: SURVEY TEAM ON SITE TUESDAY.,content/script.txt,51
+449,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_d2,2019 BOX 6: NO TRAINS HERE FOR YEARS.,content/script.txt,52
+450,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_hint,"Tune all four, then PLAY",content/script.txt,53
+451,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_tuneall,TUNE ALL FOUR TO A MESSAGE,content/script.txt,54
+452,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_linking,LINKING THE YEARS...,content/script.txt,55
+453,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_breaks,THE CONVERSATION BREAKS:,content/script.txt,56
+454,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost signal,message,gh_done,"ONE CONVERSATION, ONE BOX",content/script.txt,57
+455,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost_signal,plaque,word,CLEAR,content/script.txt,463
+456,XII THE GHOST SIGNAL (AKARI HEIGHTS),ghost_signal,story page after,ghost_signal,"BOX 7, ALL YEARS: A DRIVER IS COMING.",content/script.txt,457
+457,TO PACIFIC (AKARI HEIGHTS to PACIFIC),to_clockworks,title,title,TO PACIFIC,content/script.txt,488
+458,TO PACIFIC (AKARI HEIGHTS to PACIFIC),story line,line name,leg shinmachi_clockworks,OBSCURA LINE,content/lines.txt,124
+459,TO PACIFIC (AKARI HEIGHTS to PACIFIC),to_clockworks,story page before,to_clockworks,"Cold brass, with a resonant hum that you match.",content/script.txt,494
+460,TO PACIFIC (AKARI HEIGHTS to PACIFIC),to_clockworks,plaque,word,ARRIVED,content/script.txt,493
+461,TO PACIFIC (AKARI HEIGHTS to PACIFIC),the loop,message,loop_sub,"Every station, every line",content/script.txt,133
+462,TO PACIFIC (AKARI HEIGHTS to PACIFIC),the loop,message,loop_title,THE LOOP IS WHOLE,content/script.txt,134
+463,UNDER PACIFIC (PACIFIC to SHINZO),to_heart,title,title,UNDER PACIFIC,content/script.txt,608
+464,UNDER PACIFIC (PACIFIC to SHINZO),story line,line name,leg clockworks_heart,UNDER PACIFIC,content/lines.txt,312
+465,UNDER PACIFIC (PACIFIC to SHINZO),to_heart,story page before,to_heart,"The rails go on, down, under the station.",content/script.txt,614
+466,UNDER PACIFIC (PACIFIC to SHINZO),driving,message,tr_inf_cue,NO LIMIT: FULL POWER,content/script.txt,117
+467,UNDER PACIFIC (PACIFIC to SHINZO),the heart,message,heart_sub,No timetable runs here,content/script.txt,131
+468,UNDER PACIFIC (PACIFIC to SHINZO),the heart,message,heart_arrive,SHINZO,content/script.txt,132
+469,UNDER PACIFIC (PACIFIC to SHINZO),to_heart,plaque,word,ARRIVED,content/script.txt,613
+470,UNDER PACIFIC (PACIFIC to SHINZO),story line,station name,station heart,SHINZO,content/lines.txt,116
+471,THE HEART OF THE LINE (SHINZO),heart,title,title,THE HEART OF THE LINE,content/script.txt,414
+472,THE HEART OF THE LINE (SHINZO),heart,story page before,heart,"Beneath it all, something beats.",content/script.txt,416
+473,THE HEART OF THE LINE (SHINZO),heart,story page before,heart,Every station was a part of it. The line is the machine.,content/script.txt,417
+474,THE HEART OF THE LINE (SHINZO),heart,story page before,heart,"The stations light, one by one.",content/script.txt,418
+475,THE HEART OF THE LINE (SHINZO),heart,story page before,heart,The train runs once again.,content/script.txt,419
+476,THE HEART OF THE LINE (SHINZO),the heart,message,heart_reveal2,IT CARRIED TIME,content/script.txt,120
+477,THE HEART OF THE LINE (SHINZO),the heart,message,heart_reveal,IT NEVER CARRIED PASSENGERS,content/script.txt,121
+478,THE HEART OF THE LINE (SHINZO),the heart,message,heart_turn,Turn it. Let every line in,content/script.txt,122
+479,THE HEART OF THE LINE (SHINZO),the heart,message,heart_foot,KNOB turn the heart,content/script.txt,123
+480,The credits,credits,credits gold,credits,THE END,content/script.txt,432
+481,The credits,credits,credits gold,credits,OBSCURA LINE,content/script.txt,434
+482,The credits,credits,credits text,credits,by MammothCheese,content/script.txt,435
+483,The credits,credits,credits neon,credits,an Eastlake Games production,content/script.txt,436
+484,The credits,credits,credits neon,credits,built on,content/script.txt,438
+485,The credits,credits,credits text,credits,"Dinghy, by zvenson",content/script.txt,439
+486,The credits,credits,credits neon,credits,on the platform of,content/script.txt,441
+487,The credits,credits,credits text,credits,"Felucca, by Leo Kuroshita",content/script.txt,442
+488,The credits,credits,credits text,credits,and Hugelton Instruments,content/script.txt,443
+489,The credits,credits,credits text,credits,"and SLOOP, by isod89",content/script.txt,444
+490,The credits,credits,credits neon,credits,type,content/script.txt,446
+491,The credits,credits,credits text,credits,Terminus,content/script.txt,447
+492,The credits,credits,credits text,credits,thank you for listening,content/script.txt,450
+493,THE WORKSHOP,workshop,title,title,THE WORKSHOP,content/script.txt,423
+494,THE WORKSHOP,workshop,card heading,help_title,THE DAILY ROBOTS,content/script.txt,424
+495,THE WORKSHOP,workshop,card text,help,"GAUGES: SELECT, then PRESETS, then ALGORITHM. RELAYS: light all twelve buttons. METERS warm as you near. VOICE: guess the code.",content/script.txt,425
+496,THE WORKSHOP,workshop,footer,footer,HOLD HOME: leave,content/script.txt,426
+497,THE WORKSHOP,robots,message,rb_vox_hint,Play a code on C..B,content/script.txt,320
+498,THE WORKSHOP,robots,message,rb_ok,OPERATIONAL,content/script.txt,321
+499,THE WORKSHOP,robots,message,rb_says,MALFUNCTION. REPAIR. NOW.,content/script.txt,322
+500,THE WORKSHOP,workshop robots,in the code,g_robot.c,WASHER,firmware/src/g_robot.c,58
+501,THE WORKSHOP,workshop robots,in the code,g_robot.c,SWEEPER,firmware/src/g_robot.c,58
+502,THE WORKSHOP,workshop robots,in the code,g_robot.c,PORTER,firmware/src/g_robot.c,58
+503,THE WORKSHOP,workshop robots,in the code,g_robot.c,LOOM,firmware/src/g_robot.c,58
+504,THE WORKSHOP,workshop robots,in the code,g_robot.c,PRESS,firmware/src/g_robot.c,58
+505,THE WORKSHOP,workshop robots,in the code,g_robot.c,SORTER,firmware/src/g_robot.c,58
+506,THE WORKSHOP,workshop robots,in the code,g_robot.c,WELDER,firmware/src/g_robot.c,58
+507,THE WORKSHOP,workshop robots,in the code,g_robot.c,OILER,firmware/src/g_robot.c,58
+508,THE WORKSHOP,workshop robots,in the code,g_robot.c,S,firmware/src/g_robot.c,234
+509,THE WORKSHOP,workshop robots,in the code,g_robot.c,P,firmware/src/g_robot.c,234
+510,THE WORKSHOP,workshop robots,in the code,g_robot.c,A,firmware/src/g_robot.c,234
+511,THE WORKSHOP,workshop robots,in the code,g_robot.c,CDEFGAB,firmware/src/g_robot.c,257
+512,THE WORKSHOP,workshop,plaque,word,REPAIRED,content/script.txt,427
+513,Off the title menu: the Enoden,Enoden,message,en_title,ENODEN,content/script.txt,153
+514,Off the title menu: the Enoden,Enoden,message,en_help,Fujisawa to Kamakura. Stop at the marker.,content/script.txt,155
+515,Off the title menu: the Enoden,Enoden,message,en_ctrl,"PLAY power  SEQ reverser  ARP doors, whistle  PRESETS power/brake  REC horn  FX dimmer, SEL call",content/script.txt,156
+516,Off the title menu: the Enoden,Enoden,message,en_foot,KNOB stretch  PLAY drive  HOME,content/script.txt,157
+517,Off the title menu: the Enoden,Enoden,message,en_footer,PRESETS NOTCH  REC  FX  SEL,content/script.txt,158
+518,Off the title menu: the Enoden,Enoden,station name,station fujisawa,FUJISAWA,content/enoden.txt,10
+519,Off the title menu: the Enoden,Enoden,station name,station ishigami,ISHIGAMI,content/enoden.txt,15
+520,Off the title menu: the Enoden,Enoden,station name,station yanagikoji,YANAGIKOJI,content/enoden.txt,20
+521,Off the title menu: the Enoden,Enoden,station name,station kugenuma,KUGENUMA,content/enoden.txt,25
+522,Off the title menu: the Enoden,Enoden,station name,station shonan_kaigan_koen,SHONAN-KAIGAN-KOEN,content/enoden.txt,30
+523,Off the title menu: the Enoden,Enoden,station name,station enoshima,ENOSHIMA,content/enoden.txt,35
+524,Off the title menu: the Enoden,Enoden,station name,station koshigoe,KOSHIGOE,content/enoden.txt,40
+525,Off the title menu: the Enoden,Enoden,station name,station kamakura_kokomae,KAMAKURA-KOKOMAE,content/enoden.txt,45
+526,Off the title menu: the Enoden,Enoden,station name,station shichirigahama,SHICHIRIGAHAMA,content/enoden.txt,50
+527,Off the title menu: the Enoden,Enoden,station name,station inamuragasaki,INAMURAGASAKI,content/enoden.txt,55
+528,Off the title menu: the Enoden,Enoden,station name,station gokurakuji,GOKURAKUJI,content/enoden.txt,60
+529,Off the title menu: the Enoden,Enoden,station name,station hase,HASE,content/enoden.txt,65
+530,Off the title menu: the Enoden,Enoden,station name,station yuigahama,YUIGAHAMA,content/enoden.txt,70
+531,Off the title menu: the Enoden,Enoden,station name,station wadazuka,WADAZUKA,content/enoden.txt,75
+532,Off the title menu: the Enoden,Enoden,station name,station kamakura,KAMAKURA,content/enoden.txt,80
+533,Off the title menu: the Enoden,Enoden,line name,leg fujisawa_ishigami,ENODEN,content/enoden.txt,85
+534,Off the title menu: the Enoden,Enoden,line name,leg ishigami_yanagikoji,ENODEN,content/enoden.txt,98
+535,Off the title menu: the Enoden,Enoden,line name,leg yanagikoji_kugenuma,ENODEN,content/enoden.txt,111
+536,Off the title menu: the Enoden,Enoden,line name,leg kugenuma_shonan_kaigan_koen,ENODEN,content/enoden.txt,126
+537,Off the title menu: the Enoden,Enoden,line name,leg shonan_kaigan_koen_enoshima,ENODEN,content/enoden.txt,139
+538,Off the title menu: the Enoden,Enoden,line name,leg enoshima_koshigoe,ENODEN,content/enoden.txt,153
+539,Off the title menu: the Enoden,Enoden,line name,leg koshigoe_kamakura_kokomae,ENODEN,content/enoden.txt,165
+540,Off the title menu: the Enoden,Enoden,line name,leg kamakura_kokomae_shichirigahama,ENODEN,content/enoden.txt,178
+541,Off the title menu: the Enoden,Enoden,line name,leg shichirigahama_inamuragasaki,ENODEN,content/enoden.txt,191
+542,Off the title menu: the Enoden,Enoden,line name,leg inamuragasaki_gokurakuji,ENODEN,content/enoden.txt,205
+543,Off the title menu: the Enoden,Enoden,line name,leg gokurakuji_hase,ENODEN,content/enoden.txt,219
+544,Off the title menu: the Enoden,Enoden,line name,leg hase_yuigahama,ENODEN,content/enoden.txt,234
+545,Off the title menu: the Enoden,Enoden,line name,leg yuigahama_wadazuka,ENODEN,content/enoden.txt,247
+546,Off the title menu: the Enoden,Enoden,line name,leg wadazuka_kamakura,ENODEN,content/enoden.txt,259
+547,Off the title menu: the endless line,endless,message,el_footer,PRESETS  K1-K4 MIX  HOME STOP,content/script.txt,159
+548,Off the title menu: the endless line,endless,message,el_title,ENDLESS,content/script.txt,160
+549,Off the title menu: the endless line,endless,message,el_help,Drive the endless line. Your speed sets the beat.,content/script.txt,161
+550,Off the title menu: the endless line,endless,message,el_ctrl,"PRESETS power and brake  KEYS play along  K1-K4 drums bass pads arp  REC ARP horn, whistle  ALGORITHM change song",content/script.txt,162
+551,Developer mode (hold FX + GLO),developer mode,message,dev_on,DEVELOPER MODE: ALL OPEN,content/script.txt,163
+552,Developer mode (hold FX + GLO),developer mode,message,dev_off,DEVELOPER MODE OFF,content/script.txt,164

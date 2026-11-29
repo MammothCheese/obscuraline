@@ -20,6 +20,11 @@ Install it from [The Firmware Hub](https://thefirmwarehub.com/), or download the
 [Releases](https://github.com/MammothCheese/obscuraline/releases/latest) and install it as you would any FM-1
 firmware. Switch on, press **PLAY**, and the story takes it from there.
 
+## 日本語版 (Japanese edition)
+
+A separate Japanese edition is in each release as `obscura-X.Y-ja.fwsc`: every screen in Japanese, in the style of
+Japanese rail games. **[日本語ガイド](https://mammothcheese.github.io/obscuraline/guide_ja.html)**
+
 ## Build it yourself
 
 On Linux (x86-64), or Windows with WSL: install the JieLi toolchain with `tools/get_toolchain.sh` and check out the
@@ -33,6 +38,8 @@ sh tests/run_tests.sh       # the host tests
 ```
 
 On Windows, `wsl -d Ubuntu -- sh wsl_build.sh` does both from this folder.
+
+The Japanese edition: on a copy of this folder, `python3 tools/ja/apply_ja.py`, then `./build.sh`.
 
 The story, the puzzles and the lines are plain text in [`content/`](content/): see `content/README.txt`. Change
 them and build again; `tools/content.py` checks them first.

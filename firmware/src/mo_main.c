@@ -548,6 +548,75 @@ static void mo_cheat(void)
     }
 }
 
+/* ---- the battery: a low-battery warning (as in Quartet and the Clavioline). The battery reaches the ADC (ch3) through
+ * a divider whose values no document gives: BATT_LOW is about 10 % left for a lithium cell (~3.6 V) through an assumed
+ * 1:2 divider, an ESTIMATE (developer mode shows the raw reading, to calibrate it). The reading does not follow USB
+ * power, so the warning hides while a computer is connected */
+#define BATT_LOW 558
+#define BATT_OK 570                             /* (the warning clears above this) */
+static int32_t batt_avg = -1;                   /* the raw reading x16, smoothed over ~4 s; -1 = none yet */
+static uint32_t batt_low;
+static int32_t batt_read(void)
+{
+#ifdef DINGHY_HOST
+#ifdef HOST_BATT
+    return HOST_BATT;                           /* (a host build can pretend: -DHOST_BATT=500) */
+#else
+    return -1;
+#endif
+#else
+    return fm1_adc_read(FM1_ADC_BATT);
+#endif
+}
+static uint32_t usb_powered(void)              /* plugged in to a computer: the host is sending USB frames */
+{
+#ifdef DINGHY_HOST
+#ifdef HOST_USB
+    return 1u;
+#else
+    return 0u;
+#endif
+#else
+    return usb.up && usb.config && !usb.suspended;
+#endif
+}
+static void batt_poll(void)                     /* main loop, 4 times a second */
+{
+    static uint32_t t;
+    int32_t v;
+    if (fm1_ms - t < 250u) return;
+    t = fm1_ms;
+    if ((v = batt_read()) < 0) return;
+    if (batt_avg < 0) batt_avg = v * 16;
+    batt_avg += (v * 16 - batt_avg) / 16;
+    if (!batt_low && batt_avg < BATT_LOW * 16) batt_low = 1;
+    else if (batt_low && batt_avg > BATT_OK * 16) batt_low = 0;
+}
+static void batt_draw(void)                     /* over every screen: LOW BATTERY blinking at the top (1 s on, 1 s off) */
+{
+    char t[16] = "BATT ----";
+    const char *s;
+    int32_t w, x;
+    uint16_t c = RGB(255, 150, 40), dark = RGB(22, 14, 34);
+    if (dev_mode) {                             /* (developer mode: the raw reading, always: to calibrate BATT_LOW) */
+        if (batt_avg >= 0) {
+            uint32_t raw = (uint32_t)(batt_avg + 8) / 16u;
+            t[5] = (char)('0' + raw / 1000u % 10u); t[6] = (char)('0' + raw / 100u % 10u);
+            t[7] = (char)('0' + raw / 10u % 10u); t[8] = (char)('0' + raw % 10u);
+        }
+        s = t;
+    } else if (batt_low && !usb_powered() && ((fm1_ms / 1000u) & 1u)) s = T_BATT_LOW;
+    else return;
+    w = text_w(&FONT_S, s) + 36;
+    x = (SW - w) / 2;
+    g_rrect(x, 1, w, 20, 5, dark);
+    g_rframe(x, 1, w, 20, 5, 2, c);
+    g_rect(x + 6, 6, 17, 10, c); g_rect(x + 8, 8, 13, 6, dark);   /* (an empty battery: its case...) */
+    g_rect(x + 23, 9, 2, 4, c);                 /* (...its nub, and a last sliver of charge) */
+    g_rect(x + 9, 9, 3, 4, c);
+    g_text(x + 29, 2, &FONT_S, s, c);
+}
+
 static void frame(void)
 {
     const game_t *g = ch_game(st.chap);
@@ -998,6 +1067,7 @@ static void frame(void)
         break;
     }
     }
+    batt_draw();
 #ifdef DINGHY_HOST
     host_screens();
 #endif
@@ -1080,6 +1150,7 @@ static void app_main(void)
     for (;;) {
         platform_poll();
         kb_service();
+        batt_poll();
         if (fm1_ms - t_frame >= 33u) {          /* ~30 frames a second */
             t_frame = fm1_ms;
             frame();

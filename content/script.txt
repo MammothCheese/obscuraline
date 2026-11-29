@@ -162,6 +162,7 @@ el_help        = Drive the endless line. Your speed sets the beat.
 el_ctrl        = PRESETS power and brake  KEYS play along  K1-K4 drums bass pads arp  REC ARP horn, whistle  ALGORITHM change song
 dev_on         = DEVELOPER MODE: ALL OPEN
 dev_off        = DEVELOPER MODE OFF
+batt_low       = LOW BATTERY
 bp_foot        = PLAY: BACK TO THE MAP
 bp_new         = NEW
 bp_locked      = ?

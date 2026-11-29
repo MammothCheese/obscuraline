@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBSCURA LINE 遊び方ガイド</title>
+<style>
+:root { --bg: #0e0a1e; --panel: #171130; --line: #2c2350; --ink: #ece6f6; --dim: #a69cc0; --pink: #ff3fa6; --cyan: #3fe0ff; --gold: #ffc23f; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.8 "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 32px 20px 56px; }
+header { text-align: center; }
+.logo { font: 700 44px/1 "Arial Narrow", Arial, sans-serif; letter-spacing: 3px; color: #fff; text-shadow: 3px 3px 0 var(--pink); margin: 8px 0 2px; }
+.logo span { display: block; font-size: 18px; letter-spacing: 10px; color: var(--cyan); text-shadow: none; margin-top: 6px; }
+.lead { color: var(--dim); margin: 14px 0 20px; }
+.lang { display: inline-block; margin: 0 0 18px; padding: 6px 14px; border: 1px solid var(--gold); border-radius: 8px; color: var(--gold); font-size: 14px; }
+.lang a { color: var(--cyan); }
+.anim { display: block; width: 240px; max-width: 100%; height: auto; margin: 0 auto; image-rendering: pixelated; border: 2px solid var(--line); border-radius: 10px; }
+.cap { text-align: center; color: var(--dim); font-size: 13px; margin: 6px 0 0; }
+.dl { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 22px 0 6px; }
+.dl a { text-decoration: none; padding: 10px 18px; border-radius: 8px; font-weight: 700; }
+.dl a.a1 { background: var(--pink); color: #fff; }
+.dl a.a2 { border: 2px solid var(--cyan); color: var(--cyan); }
+.dlnote { text-align: center; margin: 4px 0 0; }
+.dlnote code { font: 13px "Consolas", monospace; color: var(--gold); }
+nav { margin: 28px 0 8px; padding: 12px 16px; background: var(--panel); border-radius: 10px; font-size: 14px; }
+nav a { color: var(--cyan); text-decoration: none; margin-right: 14px; white-space: nowrap; }
+h2 { font-size: 21px; margin: 40px 0 10px; padding-left: 10px; border-left: 4px solid var(--pink); }
+h3 { font-size: 17px; margin: 24px 0 6px; color: var(--gold); }
+p, li { color: var(--ink); }
+ul { padding-left: 1.3em; }
+.note { color: var(--dim); font-size: 14px; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td:first-child { width: 7.5em; white-space: nowrap; }
+.intro { color: #fff; font-size: 18px; word-break: keep-all; }
+strong.t { color: var(--gold); font-weight: 700; }
+kbd { font: 700 13px/1 "Consolas", monospace; color: var(--bg); background: var(--cyan); padding: 3px 6px; border-radius: 4px; }
+kbd.p { background: var(--pink); color: #fff; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--dim); font-size: 13px; line-height: 1.7; }
+footer a { color: var(--cyan); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="logo">OBSCURA<span>LINE</span></div>
+  <p class="lead"><strong class="intro">M-VAVE FM-1で楽しむ、<wbr>謎めいた鉄道アドベンチャー。</strong><br>懐かしい風景の中を電車で走り、駅に眠る機械を修理し、シンセを奏でる。音楽と謎解きで、この路線に隠された秘密を解き明かそう。</p>
+  <p class="lang">日本語版：ゲーム内の表示は日本語です（曲名・評価などは英語表記）。英語版は別のファームウェアです（<a href="guide.html">English</a>）。</p>
+  <img class="anim" src="mixtape_ja.gif" alt="ゲーム画面：物語のページ、夜の運転と警笛の合図、停止位置での停車、スコア、タイトルのループ" width="240" height="240">
+  <p class="cap">実際のゲーム画面（日本語版）</p>
+  <div class="dl">
+    <a class="a1" href="https://thefirmwarehub.com/firmware/obscuraline/">The Firmware Hub</a>
+    <a class="a2" href="https://github.com/MammothCheese/obscuraline/releases/latest">GitHub でダウンロード</a>
+  </div>
+  <p class="note dlnote">ダウンロードの際は、ファイル名が <code>-ja.fwsc</code> で終わる日本語版を選んでください。</p>
+</header>
+
+<nav>
+  <a href="#controls">基本操作</a><a href="#map">地図</a><a href="#drive">運転ガイド</a><a href="#stations">駅と謎</a><a href="#rides">リズムゲーム路線</a><a href="#beyond">その先へ</a>
+</nav>
+
+<h2 id="controls">基本操作</h2>
+<p>ほとんどの操作は、ゲームの中でその都度説明されます。どこでも使えるのは次のとおりです。</p>
+<table>
+  <tr><td><kbd class="p">PLAY</kbd></td><td>進む（開始・次へ・決定）</td></tr>
+  <tr><td><kbd>HOME</kbd></td><td>地図にもどる（2回でタイトルへ）</td></tr>
+  <tr><td><kbd>SAVE</kbd> 長押し</td><td>どうしても進めない謎や運転をスキップ</td></tr>
+  <tr><td><kbd>EDIT</kbd></td><td>説明カードをもう一度見る</td></tr>
+  <tr><td>ノブ</td><td>地図で駅や路線を選ぶ</td></tr>
+  <tr><td><kbd>MASTER</kbd></td><td>音量</td></tr>
+</table>
+<p class="note">光っているボタンが、いま使えるボタンです。画面下のバーにも操作が表示されます。</p>
+
+<h2 id="map">地図</h2>
+<ul>
+  <li>ノブで、たどり着いた駅とそこから出る路線を選び、<kbd class="p">PLAY</kbd> で駅の謎に挑むか、路線を運転します。</li>
+  <li>駅の謎を解くと駅が復旧し、次の路線が開通します。</li>
+  <li><kbd>FX</kbd> で列車の図面を表示します。直した部品と、それぞれのボタンがわかります。</li>
+</ul>
+
+<h2 id="drive">運転ガイド</h2>
+<h3>1. 運転準備</h3>
+<ul>
+  <li><kbd class="p">PLAY</kbd> で電源を入れます。</li>
+  <li>運転台が短いフレーズを鳴らします。鍵盤で同じフレーズを弾いてください。</li>
+  <li><kbd>SEQ</kbd> でレバーサを前進に入れ、<kbd>ARP</kbd> でドアを閉めます（「ドアが閉まります」）。</li>
+</ul>
+<h3>2. 力行・制動</h3>
+<ul>
+  <li><kbd>PRESETS</kbd> ノブが<strong class="t">マスコン</strong>（主幹制御器）です。右へ回すと力行、左へ回すとブレーキです。<strong class="t">力行5段・ブレーキ8段</strong>。</li>
+  <li>ブレーキの最後の一段は<strong class="t">非常ブレーキ</strong>。使うと採点で減点されます。</li>
+  <li>中央に戻すと惰行になります。</li>
+</ul>
+<p class="note">ブレーキは早めに、やさしく。電車は思ったより止まりません。</p>
+<h3>3. 制限速度と停止位置</h3>
+<ul>
+  <li>丸い標識が<strong class="t">制限速度</strong>。横の小さな数字は、この先の制限とその距離です。</li>
+  <li>駅が近づくと<strong class="t">停止位置</strong>までの距離が表示されます。先頭を停止位置にぴったり合わせましょう。</li>
+  <li>懐中時計を直すと時刻表が加わります。時刻表どおりに着く<strong class="t">定刻運転</strong>で、さらに加点されます。</li>
+</ul>
+<p>ホームに着くと、停止位置・到着時刻・途中のできごとで F〜S の評価がつきます。同じ路線は何度でも走り直せます。</p>
+<h3>4. 列車の機能解放</h3>
+<p>謎を解くと列車の部品がもどり、運転中にできる操作が増えます。うまくこなすと +1 です。</p>
+<table>
+  <tr><td><kbd>REC</kbd> 警笛</td><td>前方にキツネや人がいるとき</td></tr>
+  <tr><td><kbd>SEL</kbd> <strong class="t">指差喚呼</strong></td><td>黄色の速度標識で</td></tr>
+  <tr><td><kbd>ARP</kbd> 汽笛</td><td>トンネルや鉄橋の手前、汽笛吹鳴標識（W）で</td></tr>
+  <tr><td><kbd>FX</kbd> 減光</td><td>対向列車とすれ違うとき</td></tr>
+</table>
+<p>シンセが直ると、鍵盤で合わせて弾けます。間奏では列車が定速で走るので、拍に合わせて弾きましょう。</p>
+
+<h2 id="stations">十二の駅、十二の謎</h2>
+<ul>
+  <li>どの駅でも、何かが止まっています。謎は説明カードから始まり、やることと使う操作が書いてあります。</li>
+  <li>多くの謎は、目だけでなく耳で解きます。カチッという音や拍、うなり、メロディに耳を澄ませてください。</li>
+  <li>本当に困ったら <kbd>SAVE</kbd> 長押しで答えが見られます。</li>
+</ul>
+
+<h2 id="rides">リズムゲーム路線</h2>
+<p>二つの路線は運転ではなくリズムゲームです。海辺の路面電車ではベルを、祭りの電車では太鼓を、線に来たら拍に合わせて <kbd>C</kbd> <kbd>D</kbd> <kbd>E</kbd> で鳴らします。失敗はなく、どれだけ合わせられたかで評価が決まります。</p>
+
+<h2 id="beyond">その先へ</h2>
+<p>ループをすべて走りきると、路線の秘密がわかります。クリア後は、湘南海岸線とエンドレス走行（メニューの「エンドレス」）の二つのモードが遊べます。</p>
+
+<footer>
+  OBSCURA LINE　作：MammothCheese（Eastlake Games）<br>
+  Dinghy（zvenson）をベースに、Felucca（Leo Kuroshita, Hugelton Instruments）と SLOOP（isod89）のプラットフォーム上で制作。オープンソース（GPL-3.0）。<br>
+  日本語フォント：GNU Unifont JP、PixelMplus。<br>
+  <a href="guide.html">English guide</a>
+</footer>
+</main>
+</body>
+</html>

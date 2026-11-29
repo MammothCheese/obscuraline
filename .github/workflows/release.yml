@@ -1,5 +1,6 @@
 # Obscura Line (from Dinghy's workflow): build the FM-1 package on GitHub on every push, run the host tests and
-# the walkthrough, keep the .fwsc as an artifact; on a tag vX.Y publish the release with
+# the walkthrough, keep the .fwsc as an artifact; build the Japanese edition beside it (tools/ja, on a copy of the
+# tree); on a tag vX.Y publish the release, obscura-X.Y.fwsc and obscura-X.Y-ja.fwsc, with
 # a build attestation (actions/attest-build-provenance): the Firmware Hub shows "Built from source" for these files.
 # The JieLi toolchain comes from pkgman.jieliapp.com (tools/get_toolchain.sh), the AC79 SDK from gitee.com, as in
 # sloopDX's and OberVave's workflows.
@@ -71,11 +72,21 @@ jobs:
           sh tests/run_host.sh tests/walkthrough.txt
           sh tests/run_host.sh tests/workshop.txt   # the daily robots
 
+      - name: The Japanese edition (tools/ja/apply_ja.py on a copy of the tree, then the build)
+        run: |
+          J="$RUNNER_TEMP/ja"
+          rm -rf "$J" && mkdir -p "$J"
+          tar --exclude=./build --exclude=./.git -cf - . | tar -xf - -C "$J"
+          (cd "$J" && python3 tools/ja/apply_ja.py && sh build.sh)
+          cp "$J/build/obscura.fwsc" build/obscura-ja.fwsc
+
       - name: Release packages (tags only)
         if: github.ref_type == 'tag'
         run: |
           V="${GITHUB_REF_NAME#v}"
           sh build.sh --release "$V"
+          (cd "$RUNNER_TEMP/ja" && sh build.sh --release "$V-ja")
+          cp "$RUNNER_TEMP/ja/build/obscura-$V-ja.fwsc" build/
           ls -l build/obscura-"$V"*.fwsc
           (cd build && sha256sum obscura-"$V"*.fwsc > SHA256SUMS)
 

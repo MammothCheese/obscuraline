@@ -212,6 +212,7 @@ typedef struct {
 #define T_EL_CTRL "PRESETS power and brake  KEYS play along  K1-K4 drums bass pads arp  REC ARP horn, whistle  ALGORITHM change song"
 #define T_DEV_ON "DEVELOPER MODE: ALL OPEN"
 #define T_DEV_OFF "DEVELOPER MODE OFF"
+#define T_BATT_LOW "LOW BATTERY"
 #define T_BP_FOOT "PLAY: BACK TO THE MAP"
 #define T_BP_NEW "NEW"
 #define T_BP_LOCKED "?"

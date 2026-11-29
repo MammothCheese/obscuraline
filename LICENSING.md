@@ -16,12 +16,15 @@ complete source under the same licence too.
 | The wiring `platform.c`, the host mode `tests/host.c` | zvenson ([Dinghy](https://github.com/zvenson/dinghy)) |
 | The game Obscura Line is built on: `mo_*.c`, the puzzles `g_*.c` (but `g_travel.c`), `tools/gen_mo_tables.py`, `firmware/gen/mo_tables.h`, `tests/walkthrough.py`, `tools/content.py`, `tools/style/`; its puzzle designs | the Mechanica Obscura authors, GPL-3.0-only |
 | Obscura Line: `firmware/src/obscura.c`, `g_travel.c` (the train engine from DENSHA FM1), `g_rhythm.c`, `content/`, the lines and travel parts of `tools/content.py`, its story, music and art (all drawn in code) | MammothCheese (Eastlake Games), 2026, GPL-3.0-only |
+| The Japanese edition: `tools/ja/` (the translation, `apply_ja.py`, the kana cipher `g_cipher_kana.c`, after Mechanica Obscura's `g_cipher.c`), `tools/text_export.py`, `docs/guide_ja.html` | MammothCheese (Eastlake Games), 2026, GPL-3.0-only |
 
 ## Third-party material
 
 | What | Licence | Where |
 | --- | --- | --- |
 | Terminus font 8x16 (ter-u16n), rendered into `firmware/gen/felucca_font.h` | SIL OFL 1.1 | `assets/fonts/Terminus-LICENSE.txt` |
+| GNU Unifont JP 16.0.04 (`tools/ja/fonts/unifont_jp.otf`), the 16 px Japanese glyphs, rendered into `firmware/gen/ja_font.h` for the Japanese edition | SIL OFL 1.1 (or GPL-2.0-or-later with the font embedding exception) | `tools/ja/fonts/Unifont-JP-LICENSE.txt` |
+| PixelMplus 12 (`tools/ja/fonts/PixelMplus12-Regular.ttf`), the 24 px Japanese glyphs, likewise | M+ FONT LICENSE (free use, copy and distribution) | `tools/ja/fonts/PixelMplus_LICENSE.txt` |
 | JieLi AC79 SDK: `uboot.boot`, `cfg_tool.bin`, `eq_cfg_hw.bin` are read from your SDK checkout at build time and placed in the package; no SDK files are in this tree | Apache-2.0 | <https://gitee.com/Jieli-Tech/fw-AC79_AIoT_SDK> |
 
 ## The logo
